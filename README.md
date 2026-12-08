@@ -16,6 +16,25 @@ Instead of letting an LLM freely rewrite documents and hallucinate numbers, PDF 
 
 ---
 
+## Screenshots
+
+### 1. Bilingual Side-by-Side Reading
+> Institutional macro/fixed-income PDF purified into clean Markdown with synchronized English & Chinese panes, document library management, and one-click PDF/Markdown export.
+
+![Bilingual Side-by-Side Reading](docs/screenshots/bilingual-reading.jpg)
+
+### 2. Chart Extraction, Selection AI Toolbar & Original PDF Verification
+> Preserved figure graphics, captions & source lines, inline selection toolbar (AI Format / Ask AI / Highlight / Note), and side-by-side original PDF page inspection.
+
+![Chart Extraction and Original PDF Verification](docs/screenshots/charts-and-source-pdf.jpg)
+
+### 3. Built-in xAI (Grok) Official API Integration
+> First-class xAI Grok preset (`https://api.x.ai/v1`, `grok-4.3` / `grok-4.7` multimodal text & vision) with reasoning effort and translation thinking controls.
+
+![Built-in xAI Grok Settings](docs/screenshots/xai-grok-settings.jpg)
+
+---
+
 ## Why This Project Exists
 
 Institutional sell-side PDF reports from **Bank of America, Deutsche Bank, Goldman Sachs, J.P. Morgan, Morgan Stanley, Citi**, and similar global research houses routinely break ordinary PDF-to-Markdown tools:

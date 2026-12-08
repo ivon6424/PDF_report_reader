@@ -6,6 +6,23 @@ Windows 桌面应用，**主要面向主流外资投行与研究机构报告（�
 
 **接入 xAI Grok API（`grok-4.3` / `grok-4.7`）可进一步显著提升转换与翻译效果**：凭借 Grok 原生多模态视觉理解与超长上下文能力，模型可直接参与复杂版面原页预审、跨栏/并排图表消歧与财经专业英译中，同时由本机程序严格校验数字、正负号、基点、币种与表格结构，兼顾高质量输出与零幻觉底线。内置支持 **xAI (Grok)**、**DeepSeek**、**OpenCode Zen** 及自定义 OpenAI 兼容 API。
 
+## 界面预览
+
+### 1. 投行研报净化与中英双栏对照阅读
+> 将复杂外资研报净化为结构清晰的可编辑阅读稿，左侧文档库支持分类与筛选，顶部支持一键导出译文/原文 PDF 与 Markdown。
+
+![中英对照阅读界面](docs/screenshots/bilingual-reading.jpg)
+
+### 2. 图表保留、选区 AI 工具条与 PDF 原页同步核对
+> 完整保留图表、图题与来源行，支持选中文字弹出「AI 整理 / 询问 AI / 高亮 / 添加备注」，右侧可随时展开原始 PDF 页面逐页对照。
+
+![图表保留与原页对照](docs/screenshots/charts-and-source-pdf.jpg)
+
+### 3. 内置 xAI (Grok) 官方 API 配置
+> 原生内置 **xAI 官方 API · Grok**（`https://api.x.ai/v1`），支持 `grok-4.3` / `grok-4.7` 多模态模型、思考强度与翻译思考独立控制。
+
+![xAI Grok 设置界面](docs/screenshots/xai-grok-settings.jpg)
+
 ## 启动
 
 双击项目根目录的 **启动拾页.cmd**。启动脚本自动选择最新打包版本，当前为 `release/v0.5.20/win-unpacked/Local Reader.exe`。升级时先关闭旧版本窗口。
