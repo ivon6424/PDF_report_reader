@@ -8,7 +8,9 @@
 ![Stack](https://img.shields.io/badge/stack-Electron%2041%20%7C%20React%2019%20%7C%20Python%203.12-orange)
 ![AI](https://img.shields.io/badge/AI-xAI%20Grok%20%7C%20DeepSeek%20%7C%20Offline%20CTranslate2-purple)
 
-**A local-first AI desktop reader built for complex multi-column PDF research reports, financial briefings, and web articles.**
+**A local-first AI desktop reader built specifically for institutional research PDFs from major global investment banks — including Bank of America (BofA), Deutsche Bank, Goldman Sachs, J.P. Morgan, Morgan Stanley, Citi, and more.**
+
+Connecting the **xAI Grok API** (`grok-4.3` / `grok-4.7`) further elevates both **PDF-to-Markdown conversion accuracy** (via multimodal page-image layout preflight & complex column/table disambiguation) and **financial bilingual translation fluency & fidelity**, while deterministic local checks strictly guard every number, table cell, and disclosure boundary.
 
 Instead of letting an LLM freely rewrite documents and hallucinate numbers, PDF Report Reader follows a strict engineering contract: **deterministic code enforces document structure, text conservation, and numeric fidelity; AI handles layout judgment, translation, and structural suggestions; and the human reader keeps final control.**
 
@@ -16,13 +18,13 @@ Instead of letting an LLM freely rewrite documents and hallucinate numbers, PDF 
 
 ## Why This Project Exists
 
-Institutional PDF reports (investment banks, macro research, academic whitepapers) break ordinary PDF-to-Markdown tools:
+Institutional sell-side PDF reports from **Bank of America, Deutsche Bank, Goldman Sachs, J.P. Morgan, Morgan Stanley, Citi**, and similar global research houses routinely break ordinary PDF-to-Markdown tools:
 - Multi-column prose gets interleaved left-to-right across column gutters.
 - Financial tables lose columns, merge multi-line headers, or turn into unreadable text fragments.
 - Disclaimers, analyst contact sidebars, and vertical printer control strips pollute body paragraphs and waste API tokens.
 - LLM translation silently alters signs (`-2%` vs `sub-2%`), basis points (`bps`), currency symbols, or percentages without alerting the reader.
 
-**PDF Report Reader** solves this with a multi-stage local Python PDF/OCR pipeline, optional multimodal AI layout preflight (including **xAI Grok**, DeepSeek, or custom OpenAI-compatible endpoints), deterministic post-checks, and a rich bilingual Tiptap editor—while keeping all documents, annotations, and DPAPI-encrypted keys strictly on your machine.
+**PDF Report Reader** solves this with a multi-stage local Python PDF/OCR pipeline enhanced by **xAI Grok API** multimodal vision & long-context reasoning (as well as DeepSeek or custom OpenAI-compatible endpoints), deterministic post-checks, and a rich bilingual Tiptap editor—while keeping all documents, annotations, and DPAPI-encrypted keys strictly on your machine.
 
 ---
 
