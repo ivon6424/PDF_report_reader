@@ -2,7 +2,8 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { AiService, applyGroups, translationItems, applyTranslation, normalizeBase, batches, requestOptions, plain, OPENCODE, isOpencode, gatewayMessage } = require('../electron/ai.cjs');
+const { AiService, applyGroups, translationItems, applyTranslation, normalizeBase, batches, requestOptions, plain, XAI, isXai, OPENCODE, isOpencode, gatewayMessage } = require('../electron/ai.cjs');
+const visual = require('../electron/visual.cjs');
 const usageMeter = require('../electron/usage.cjs');
 const p = (text, marks = []) => ({ type: 'paragraph', attrs: { page: 1, blockId: text }, content: [{ type: 'text', text, marks }] });
 const secure = { isEncryptionAvailable: () => true, encryptString: s => Buffer.from('sealed:' + s), decryptString: b => b.toString().slice(7) };
@@ -320,4 +321,57 @@ test('OpenCode Zen: the endpoint is the Go subscription plane, one stable sessio
   assert.equal(organized.usage.cost.priced, 1);
   assert.equal(organized.usage.cost.unpriced, 0);
   assert.ok(organized.usage.cost.total > 0, 'a DeepSeek model on the gateway is priced');
+});
+
+test('xAI (Grok): defaults to api.x.ai/v1, omits reasoning_effort when default, forwards explicit effort, resolves multimodal vision model automatically, and records unpriced token usage', async () => {
+  const seen = [];
+  let reply = () => Response.json({ choices: [{ finish_reason: 'stop', message: { content: 'OK' } }] });
+  const service = new AiService(root(), secure, { fetch: async (url, options) => { seen.push({ url, body: JSON.parse(options.body), headers: options.headers }); return reply(); } });
+  const saved = await service.save({ enabled: true, provider: 'xai', baseUrl: '', model: 'grok-4.3', apiKey: 'fake-xai-key' });
+  assert.equal(saved.provider, 'xai');
+  assert.equal(saved.baseUrl, XAI.baseUrl);
+  assert.equal(saved.baseUrl, 'https://api.x.ai/v1');
+  assert.equal(saved.reasoningEffort, 'default');
+  assert.equal(isXai(saved), true);
+  assert.equal(isXai({ baseUrl: 'https://api.deepseek.com' }), false);
+
+  await service.test();
+  assert.equal(seen[0].url, 'https://api.x.ai/v1/chat/completions');
+  assert.equal(seen[0].headers.Authorization, 'Bearer fake-xai-key');
+  assert.equal(seen[0].headers['x-opencode-session'], undefined);
+  assert.equal(seen[0].body.thinking, undefined);
+  assert.equal(seen[0].body.reasoning_effort, undefined);
+
+  await service.save({ ...saved, reasoningEffort: 'low' });
+  await service.test();
+  assert.equal(seen[1].body.reasoning_effort, 'low');
+
+  assert.equal(visual.modelFor(saved), 'grok-4.3');
+  assert.equal(visual.modelFor({ ...saved, model: 'grok-4.7' }), 'grok-4.7');
+  assert.equal(visual.modelFor({ ...saved, visionModel: 'grok-4.7' }), 'grok-4.7');
+  assert.equal(visual.modelFor({ ...saved, visionMode: 'off' }), null);
+
+  reply = () => Response.json({
+    model: 'grok-4.3',
+    choices: [{ finish_reason: 'stop', message: { content: JSON.stringify({ left: 'red', right: 'blue' }) } }],
+    usage: { prompt_tokens: 1200, completion_tokens: 40 },
+  });
+  const visionResult = await service.testVision();
+  assert.equal(visionResult.ok, true);
+  assert.equal(visionResult.model, 'grok-4.3');
+  assert.equal(seen[2].url, 'https://api.x.ai/v1/chat/completions');
+  assert.equal(seen[2].body.model, 'grok-4.3');
+  assert.ok(Array.isArray(seen[2].body.messages[1].content));
+  assert.equal(seen[2].body.messages[1].content[1].type, 'image_url');
+
+  reply = () => Response.json({
+    model: 'grok-4.3',
+    choices: [{ finish_reason: 'stop', message: { content: JSON.stringify({ groups: [{ ids: ['u0'], kind: 'paragraph' }] }) } }],
+    usage: { prompt_tokens: 800, completion_tokens: 200 },
+  });
+  const organized = await service.organize({ type: 'doc', content: [p('Macro outlook remains resilient.')] }, []);
+  assert.equal(organized.usage.prompt_tokens, 800);
+  assert.equal(organized.usage.completion_tokens, 200);
+  assert.equal(organized.usage.cost.priced, 0);
+  assert.equal(organized.usage.cost.unpriced, 1);
 });

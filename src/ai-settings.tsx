@@ -11,10 +11,13 @@ import type { AiSettings, AiSettingsInput, ReasoningEffort } from './types';
 // is pay-as-you-go and draws from a prepaid balance, which reports an empty
 // balance to a subscriber who never put money there — the subscription credit
 // lives on this plane only, so this is the one the application targets.
+const XAI_BASE = 'https://api.x.ai/v1';
+const XAI_PRESET = 'grok-4.3';
 const OPENCODE_BASE = 'https://opencode.ai/zen/go/v1';
 const OPENCODE_PRESET = 'deepseek-v4.1-flash';
 const PRESETS: Record<string, { id: string; label: string }[]> = {
   deepseek: [{ id: 'deepseek-flash', label: 'Flash · deepseek-flash' }, { id: 'deepseek-v4-pro', label: 'V4 Pro · deepseek-v4-pro' }],
+  xai: [{ id: XAI_PRESET, label: 'Grok 4.3 · 快速多模态 (1M)' }, { id: 'grok-4.7', label: 'Grok 4.7 · 旗舰多模态' }],
   opencode: [{ id: OPENCODE_PRESET, label: 'DeepSeek V4.1 Flash · 快' }, { id: 'deepseek-v4-pro', label: 'DeepSeek V4 Pro · 强' }],
   custom: [],
 };
@@ -62,15 +65,15 @@ export function AiSettingsForm({ config, onSaved }: { config: AiSettings | null;
       <option value="ai">AI API · 自动整理 PDF 与英译中</option><option value="local">本地离线 · 规则排版与免费翻译</option>
     </select></label>
     <label className="ai-field">服务商<select aria-label="AI 服务商" disabled={pending} value={draft.provider} onChange={event => {
-      const provider = event.target.value as 'deepseek' | 'opencode' | 'custom';
+      const provider = event.target.value as 'deepseek' | 'xai' | 'opencode' | 'custom';
       setCustomModel(provider === 'custom');
       // Each provider starts from a combination this application can actually
       // serve: DeepSeek defaults to no deliberation (cheapest and required by
-      // its own endpoint), OpenCode defaults to "not specified" because the
-      // gateway, not this application, decides which effort levels it honours.
-      setDraft({ ...draft, provider, reasoningEffort: provider === 'deepseek' ? 'none' : 'default', ...(provider === 'deepseek' ? { baseUrl: 'https://api.deepseek.com', model: 'deepseek-flash' } : {}), ...(provider === 'opencode' ? { baseUrl: OPENCODE_BASE, model: OPENCODE_PRESET } : {}) });
+      // its own endpoint), xAI/OpenCode default to "not specified" so each
+      // model uses its native reasoning behavior unless explicitly overridden.
+      setDraft({ ...draft, provider, reasoningEffort: provider === 'deepseek' ? 'none' : 'default', ...(provider === 'deepseek' ? { baseUrl: 'https://api.deepseek.com', model: 'deepseek-flash' } : {}), ...(provider === 'xai' ? { baseUrl: XAI_BASE, model: XAI_PRESET } : {}), ...(provider === 'opencode' ? { baseUrl: OPENCODE_BASE, model: OPENCODE_PRESET } : {}) });
     }}>
-      <option value="deepseek">DeepSeek 官方 API</option><option value="opencode">OpenCode Zen · DeepSeek</option><option value="custom">其他 OpenAI 兼容 API</option>
+      <option value="deepseek">DeepSeek 官方 API</option><option value="xai">xAI 官方 API · Grok</option><option value="opencode">OpenCode Zen · DeepSeek</option><option value="custom">其他 OpenAI 兼容 API</option>
     </select></label>
     <label className="ai-field">API 地址<input aria-label="API 地址" type="url" value={draft.baseUrl} disabled={pending || draft.provider === 'opencode'} spellCheck={false} onChange={event => setDraft({ ...draft, baseUrl: event.target.value })} placeholder="https://api.deepseek.com"/></label>
     {draft.provider === 'opencode' && <p className="settings-help">OpenCode 的地址由程序固定为 Go 订阅线路的网关根地址：密钥与网关绑定，换地址必然失效，因此不开放编辑。需要其他地址请改选“其他 OpenAI 兼容 API”。</p>}
@@ -81,6 +84,7 @@ export function AiSettingsForm({ config, onSaved }: { config: AiSettings | null;
       {(PRESETS[draft.provider] || []).map(preset => <option key={preset.id} value={preset.id}>{preset.label}</option>)}
       <option value="__custom">自定义模型名称…</option>
     </select></label>
+    {draft.provider === 'xai' && <p className="settings-help">xAI Grok 4.3 与 Grok 4.7 原生支持文本与 PDF 原页图像输入，下方“视觉模型”留空即可沿用当前所选模型。“服务默认”沿用各模型原生推理行为（注意：grok-4.7 不支持“关闭思考 / none”）。密钥可在 console.x.ai 获取。</p>}
     {draft.provider === 'opencode' && <p className="settings-help">OpenCode Zen 是网关：GPT 与 Claude 系模型走各自的原生线路，本应用只实现 OpenAI 兼容的 /chat/completions，因此清单里只有该线路上的 DeepSeek 模型。此处固定使用 Go 订阅线路（/zen/go/v1），扣会员额度，不走控制台的预充值余额；若仍提示余额不足，多半是订阅到期或该模型不在订阅范围内。带 -free 后缀的模型仅供 OpenCode 客户端使用，第三方 API 调用会直接被拒绝。</p>}
     {customModel && <label className="ai-field">模型名称<input aria-label="模型名称" value={draft.model} disabled={pending} spellCheck={false} onChange={event => setDraft({ ...draft, model: event.target.value })} placeholder="填写服务商的模型 ID"/></label>}
     <div className="ai-options">
@@ -111,7 +115,7 @@ export function AiSettingsForm({ config, onSaved }: { config: AiSettings | null;
     <details className="ai-format-settings" open>
       <summary>PDF 结构预审与版面核对</summary>
       <label className="ai-field">原页核对<select aria-label="原页核对" value={draft.visionMode} disabled={pending} onChange={e=>setDraft({...draft,visionMode:e.target.value as 'auto'|'off'})}><option value="auto">自动 · 全篇结构预审</option><option value="off">关闭 · 仅使用本地版面判断</option></select></label>
-      <label className="ai-field">视觉模型<input aria-label="视觉模型" value={draft.visionModel} disabled={pending} onChange={e=>setDraft({...draft,visionModel:e.target.value})} placeholder={draft.provider==='deepseek'?'留空使用 deepseek-flash':'填写该线路确实支持图片输入的模型名称'}/></label>
+      <label className="ai-field">视觉模型<input aria-label="视觉模型" value={draft.visionModel} disabled={pending} onChange={e=>setDraft({...draft,visionModel:e.target.value})} placeholder={draft.provider==='deepseek'?'留空使用 deepseek-flash':draft.provider==='xai'?'留空沿用当前 Grok 多模态模型':'填写该线路确实支持图片输入的模型名称'}/></label>
       <label className="ai-field">每次预审新页上限<input aria-label="每次预审新页上限" type="number" min={1} max={200} value={draft.visionMaxPages} disabled={pending} onChange={e=>setDraft({...draft,visionMaxPages:Number(e.target.value)})}/></label>
       <p className="settings-help">沿用上方 API 地址和密钥。只把程序自己拿不准的页送审：首页、检测到两栏的页、页顶带作者联系方式的页；同一版面签名已被独立采纳两次的页不再送审。分批预审结构，再由程序按原文字坐标重建；确认的非正文区域跳过后续处理，方法、数据和图表说明保留。通过页面复用缓存，未通过页面保留本地阅读稿；通过后该页不再进入原页视觉复核，额外视觉复核为 2–3 次请求。DeepSeek 预审使用低推理强度减少开销。视觉模型留空即不启用本项，仅使用本地版面判断；填写前请先点下方「保存并测试图片识别」，确认这条线路确实接受图片输入。已有编辑和批注的页面保留当前内容。</p>
       <button className="button secondary" type="button" disabled={pending||!draft.enabled||draft.visionMode==='off'||!(key.trim()||config?.keyConfigured)} onClick={()=>void save('vision')}>保存并测试图片识别</button>

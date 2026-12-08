@@ -17,7 +17,11 @@ function options(value={}) {
 }
 function modelFor(config) {
   const o=options(config);if(o.visionMode==='off')return null;
-  return o.visionModel || (new URL(config.baseUrl).hostname==='api.deepseek.com'?'deepseek-flash':null);
+  if(o.visionModel)return o.visionModel;
+  const host=new URL(config.baseUrl).hostname;
+  if(host==='api.deepseek.com')return 'deepseek-flash';
+  if(host==='api.x.ai')return config.model||'grok-4.3';
+  return null;
 }
 function schema() {
   const object=properties=>({type:'object',properties,required:Object.keys(properties),additionalProperties:false});

@@ -13,7 +13,9 @@ const EFFORTS = ['default', 'none', 'minimal', 'low', 'medium', 'high', 'xhigh',
 // on the OpenAI-compatible /chat/completions plane can be used here. DeepSeek
 // is the one family this application needs; the endpoint is fixed because a
 // credential issued for Zen is not valid against any other host.
-const PROVIDERS = ['deepseek', 'opencode', 'custom'];
+const PROVIDERS = ['deepseek', 'xai', 'opencode', 'custom'];
+const XAI = { baseUrl: 'https://api.x.ai/v1', host: 'api.x.ai', defaultModel: 'grok-4.3', models: ['grok-4.3', 'grok-4.7'] };
+function isXai(config) { try { return new URL(config.baseUrl).hostname === XAI.host; } catch { return false; } }
 // OpenCode bills on separate planes that share a host but not a ledger. A Go
 // subscription is credited only on /zen/go/v1, while /zen/v1 is the pay-as-you-go
 // endpoint that draws from a prepaid balance and answers 402 "Insufficient
@@ -320,7 +322,8 @@ class AiService {
     const provider = PROVIDERS.includes(value.provider) ? value.provider : 'custom';
     // An OpenCode credential is bound to the gateway, so the address is not a
     // user setting: it is derived from the provider and cannot drift.
-    const baseUrl = normalizeBase(provider === 'opencode' ? OPENCODE.baseUrl : String(value.baseUrl || '').trim());
+    const rawBase = provider === 'opencode' ? OPENCODE.baseUrl : String(value.baseUrl || (provider === 'xai' ? XAI.baseUrl : '')).trim();
+    const baseUrl = normalizeBase(rawBase);
     const model = String(value.model || '').trim();
     if (!model || model.length > 150 || /[\r\n]/.test(model)) throw new Error('请填写有效模型名称。');
     const key = typeof value.apiKey === 'string' ? value.apiKey.trim() : '';
@@ -814,4 +817,4 @@ class AiService {
       { translationItems, applyTranslation, batches, generationKey, TRANSLATE_PROMPT, requestOptions }, options), usageMeter.SLOTS.own);
   }
 }
-module.exports = { requestOptions, unwrapInline, FORMAT_PROMPT, TRANSLATE_PROMPT, tableChecks, tableInfo, splitText, AiService, DEFAULTS, PROVIDERS, OPENCODE, gatewayMessage, isOpencode, applyGroups, translationItems, applyTranslation, batches, normalizeBase, plain };
+module.exports = { requestOptions, unwrapInline, FORMAT_PROMPT, TRANSLATE_PROMPT, tableChecks, tableInfo, splitText, AiService, DEFAULTS, PROVIDERS, XAI, isXai, OPENCODE, gatewayMessage, isOpencode, applyGroups, translationItems, applyTranslation, batches, normalizeBase, plain };
