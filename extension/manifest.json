@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "拾页 · 当前网页送入阅读器",
+  "version": "0.1.0",
+  "description": "点一下，把当前网页送进本地阅读器",
+  "permissions": ["activeTab", "contextMenus"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": {
+    "default_title": "送入拾页阅读器",
+    "default_icon": { "128": "icon.png" }
+  },
+  "icons": { "128": "icon.png" }
+}

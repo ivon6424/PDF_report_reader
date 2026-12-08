@@ -1,0 +1,950 @@
+{
+  "provenance": "Previously authorized real DeepSeek Flash/high output, Deutsche Bank pages 5,10,11; first response per source item only; no regenerated model output.",
+  "entries": [
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t0",
+        "page": 5,
+        "fullText": "The two forces of tokenized money and tokenized assets are themselves highly symbiotic. The existence of tokenized assets should widen the appeal of holding tokenized money like stablecoins, that can then be more easily deployed for returns and yields \"on chain\", without needing to be moved off-chain back into fiat currency to invest in traditional assets. Both stablecoins and tokenized bank deposits could become important means of payment for tokenized assets, with a meaningful impact on the settlement process. We will explore the nuances of this in a forthcoming FX Special Report on Programmable Money.",
+        "spans": [
+          "The two forces of tokenized money and tokenized assets are themselves highly",
+          "symbiotic.",
+          " The existence of tokenized assets should widen the appeal of holding tokenized money like stablecoins, that can then be more easily deployed for returns and yields \"on chain\", without needing to be moved off-chain back into fiat currency to invest in traditional assets. Both stablecoins and tokenized bank deposits could become important means of payment for tokenized assets, with a meaningful impact on the settlement process. We will explore the nuances of this in a forthcoming FX Special Report on Programmable Money."
+        ]
+      },
+      "output": {
+        "id": "t0",
+        "spans": [
+          "代币化货币与代币化资产这两股力量本身高度",
+          "共生。",
+          "代币化资产的存在应会扩大持有稳定币等代币化货币的吸引力，这些货币随后能更容易地在“链上”用于获取回报和收益，而无需转移至链下换回法定货币以投资传统资产。稳定币和代币化银行存款都可能成为代币化资产的重要支付手段，对结算流程产生显著影响。我们将在即将发布的一篇关于可编程货币的外汇特别报告中探讨其中的细微差别。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t1",
+        "page": 5,
+        "fullText": "From a macro perspective, we argue that US tokenization ambitions are deeply linked to supporting capital inflows into the US. Our earlier research on stablecoins discussed how they could support the diversification of dollar debt to private sector holders. Not only did the GENIUS Act introduce 1:1 reserve backing requirements for dollar stablecoin issuance, that helps power demand for front-end US T-bills; more importantly, if stablecoins help keep the world paying in dollars, they help retain the role of the dollar as a private sector savings instrument, which could help demand for assets like longer-dated Treasuries. If stablecoins are now combined with a wider universe of tokenized assets, this could encourage demand for many more US assets. This should help what we have termed a \"geopolitics-to-technology funding swap\". The US is moving away from attracting official, long-term, geopolitically motivated capital flows, towards private sector, shorter-term, technology motivated capital.",
+        "spans": [
+          "From a macro perspective, we argue that US tokenization ambitions are deeply",
+          "linked to supporting capital inflows into the US.",
+          " Our earlier research on stablecoins discussed how they could support the diversification of dollar debt to private sector holders. Not only did the GENIUS Act introduce 1:1 reserve backing requirements for dollar stablecoin issuance, that helps power demand for front-end US T-bills; more importantly, if stablecoins help keep the world paying in dollars, they help retain the role of the dollar as a private sector savings instrument, which could help demand for assets like longer-dated Treasuries. If stablecoins are now combined with a wider universe of tokenized assets, this could encourage demand for many more US assets. This should help what we have termed a \"geopolitics-to-technology funding swap\". The US is moving away from attracting official, long-term, geopolitically motivated capital flows, towards private sector, shorter-term, technology motivated capital."
+        ]
+      },
+      "output": {
+        "id": "t1",
+        "spans": [
+          "从宏观视角看，我们认为美国的代币化雄心与支持资本流入美国深度",
+          "关联。",
+          "我们此前关于稳定币的研究讨论了它们如何支持美元债务向私人部门持有者的多元化。《GENIUS法案》不仅为美元稳定币发行引入了1:1储备支持要求，这有助于提振对短端美国国库券的需求；更重要的是，如果稳定币有助于让世界继续以美元支付，它们就有助于保留美元作为私人部门储蓄工具的作用，这可能有助于对较长期国债等资产的需求。如果稳定币现在与更广泛的代币化资产体系相结合，这可能鼓励对更多美国资产的需求。这应有助于我们所说的“地缘政治到技术的融资互换”。美国正从吸引官方的、长期的、地缘政治驱动的资本流动，转向私人部门的、较短期的、技术驱动的资本。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t2",
+        "page": 5,
+        "fullText": "America's full-hearted embrace of asset tokenization - compared with China's turn away from it - can be understood in the context of both the AI race and the relative external funding position of both states. If the US is taking a capital-focused approach to the AI race, with a starting point of twin deficits, the US will naturally benefit from lowering the hurdles for foreign and private capital as much as possible. That is indeed what it is doing.",
+        "spans": [
+          "America's full-hearted embrace of asset tokenization - compared with China's",
+          "turn away from it - can be understood in the context of both the AI race and the",
+          "relative external funding position of both states. If the US is taking a capital-focused approach to the AI race, with a starting point of twin deficits, the US will",
+          "naturally benefit from lowering the hurdles for foreign and private capital as much",
+          "as possible. That is indeed what it is doing."
+        ]
+      },
+      "output": {
+        "id": "t2",
+        "spans": [
+          "美国对资产代币化的全心拥抱——与中国对它的",
+          "回避相比——可以从人工智能竞赛以及两国",
+          "相对外部融资状况的背景下理解。如果美国在人工智能竞赛中采取以资本为重点的做法，且起点是双赤字，那么美国将",
+          "自然受益于尽可能降低外国资本和私人资本",
+          "所面临的障碍。这确实正是它正在做的事。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t3",
+        "page": 5,
+        "fullText": "Part 2: America embraces Asset Tokenization",
+        "spans": [
+          "Part 2: America embraces Asset Tokenization"
+        ]
+      },
+      "output": {
+        "id": "t3",
+        "spans": [
+          "第二部分：美国拥抱资产代币化"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t4",
+        "page": 5,
+        "fullText": "We begin with a definition for asset tokenization, borrowing from the DTCC, the custodian for close to $115 trillion in US assets and an organization that finds itself at forefront of this development. Asset tokenization is the \"process of converting ownership rights to a financial asset—such as stocks, bonds or real estate—into a digital token recorded on a blockchain. These tokens represent the same legal rights as the original asset but can be transferred, tracked and managed digitally. \" They note that tokenization introduces new capabilities, from fractional ownership, faster cross-border transfers, transparent records and smart contracts. In a tokenized world, instead of waiting days for a U.S. Treasury bond to settle through multiple intermediaries, a tokenized version could settle in minutes. Also see \"Asset Tokenization 101\" from the DB Research Institute here.",
+        "spans": [
+          "We begin with a definition for asset tokenization, borrowing from the DTCC, the custodian for close to $115 trillion in US assets and an organization that finds itself at forefront of this development. ",
+          "Asset tokenization is the \"process of converting",
+          "ownership rights to a financial asset—such as stocks, bonds or real estate—into",
+          "a digital token recorded on a blockchain. These tokens represent the same legal",
+          "rights as the original asset but can be transferred, tracked and managed",
+          "digitally.",
+          " \" They note that tokenization introduces new capabilities, from fractional ownership, faster cross-border transfers, transparent records and smart contracts. In a tokenized world, instead of waiting days for a U.S. Treasury bond to settle through multiple intermediaries, a tokenized version could settle in minutes. Also see \"Asset Tokenization 101\" from the DB Research Institute here."
+        ]
+      },
+      "output": {
+        "id": "t4",
+        "spans": [
+          "我们首先给出资产代币化的定义，该定义借鉴自DTCC——其托管着近115万亿美元的美国资产，且处于这一发展前沿。",
+          "资产代币化是“将",
+          "金融资产——如股票、债券或房地产——的所有权转换为",
+          "记录在区块链上的数字代币。这些代币代表相同的法律",
+          "权利，与原始资产相同，但可以转移、追踪和",
+          "数字化管理。",
+          "”他们指出，代币化引入了新能力，包括部分所有权、更快的跨境转移、透明记录和智能合约。在代币化的世界中，美国国债不必再等待数日、通过多个中介机构完成结算，代币化版本可以在几分钟内完成结算。另见DB Research Institute的“Asset Tokenization 101”，点击此处。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t5",
+        "page": 5,
+        "fullText": "Only around $40bn of real-world assets have been tokenized to date, but the size of the tokenized asset universe is expected to grow much further and faster from here given adoption by traditional finance that is just getting underway.",
+        "spans": [
+          "Only around $40bn of real-world assets have been tokenized to date, but the size of the tokenized asset universe is expected to grow much further and faster from here given adoption by traditional finance that is just getting underway."
+        ]
+      },
+      "output": {
+        "id": "t5",
+        "spans": [
+          "迄今为止，只有约400亿美元的现实世界资产已被代币化，但鉴于传统金融的采用才刚刚开始，代币化资产总规模预计将从此进一步、更快地增长。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t6",
+        "page": 5,
+        "fullText": "In Part 1 of this paper we explored the macro motivations for America's embrace of tokenization: to reduce the hurdles for foreign capital to flow into the US and fund its AI ambitions in an increasingly competitive and existential AI race. In this section, we look at some of the more micro motivations for tokenization, and how they come together.",
+        "spans": [
+          "In Part 1 of this paper we explored the macro motivations for America's embrace of tokenization: to reduce the hurdles for foreign capital to flow into the US and fund its AI ambitions in an increasingly competitive and existential AI race. In this section, we look at some of the more micro motivations for tokenization, and how they come together."
+        ]
+      },
+      "output": {
+        "id": "t6",
+        "spans": [
+          "在本文第1部分，我们探讨了美国拥抱代币化的宏观动机：在日益激烈且关乎生存的AI竞赛中，降低外国资本流入美国的障碍，并为其AI雄心提供资金。在本节中，我们将考察代币化的一些更为微观的动机，以及它们如何共同发挥作用。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t7",
+        "page": 10,
+        "fullText": "Part 3: The future of the dollar, imbalances, and capitalism",
+        "spans": [
+          "Part 3: The future of the dollar, imbalances, and capitalism"
+        ]
+      },
+      "output": {
+        "id": "t7",
+        "spans": [
+          "第3部分：美元、失衡与资本主义的未来"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t8",
+        "page": 10,
+        "fullText": "In this final section, we look at how the AI race and approach to tokenization could impact the dollar, and how it might shape the future of global imbalances and capitalism itself.",
+        "spans": [
+          "In this final section, we look at how the AI race and approach to tokenization could impact the dollar, and how it might shape the future of global imbalances and capitalism itself."
+        ]
+      },
+      "output": {
+        "id": "t8",
+        "spans": [
+          "在最后这一部分，我们将考察AI竞赛以及对待代币化的方式可能如何影响美元，以及它可能如何塑造全球失衡乃至资本主义本身的未来。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t9",
+        "page": 10,
+        "fullText": "Tokenization meets TINA",
+        "spans": [
+          "Tokenization meets TINA"
+        ]
+      },
+      "output": {
+        "id": "t9",
+        "spans": [
+          "代币化遇上TINA"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t10",
+        "page": 10,
+        "fullText": "US equities already account for more than 50% of global equity market capitalization, and US Treasuries for more than half of OECD sovereign debt. For many investors, this gives US assets \"There is No Alternative\" status, popularly known as TINA: investors have no alternative but to hold assets which are such a large part of the global market portfolio. The position of US companies in the AI race thus far has further contributed to TINA, with investors compelled to have exposure to technology which could change the world. The ultimate outcome of the AI race will no doubt play an enormous role in whether the US' share of the global market portfolio grows or shrinks: it is not just how earnings and valuation multiples evolve, but also how terminal values of the corporate sector could change, and how debt sustainability could be impacted.",
+        "spans": [
+          "US equities already account for more than 50% of global equity market capitalization, and US Treasuries for more than half of OECD sovereign debt. For many investors, this gives US assets \"There is No Alternative\" status, popularly known as TINA: investors have no alternative but to hold assets which are such a large part of the global market portfolio. The position of US companies in the AI race thus far has further contributed to TINA, with investors compelled to have exposure to technology which could change the world. The ultimate outcome of the AI race will no doubt play an enormous role in whether the US' share of the global market portfolio grows or shrinks: it is not just how earnings and valuation multiples evolve, but also how terminal values of the corporate sector could change, and how debt sustainability could be impacted."
+        ]
+      },
+      "output": {
+        "id": "t10",
+        "spans": [
+          "美国股票已占全球股票市值的50%以上，美国国债占OECD主权债务的一半以上。对许多投资者而言，这使美国资产具有“别无选择”（There is No Alternative）的地位，俗称TINA：投资者别无选择，只能持有在全球市场投资组合中占据如此大比例的资产。迄今为止，美国公司在AI竞赛中的地位进一步助推了TINA，投资者被迫配置可能改变世界的技术。AI竞赛的最终结果无疑将在很大程度上决定美国在全球市场投资组合中的份额是增长还是缩小：这不仅关乎盈利和估值倍数如何演变，还关乎企业部门的终值可能如何变化，以及债务可持续性可能受到何种影响。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t11",
+        "page": 10,
+        "fullText": "TINA is already playing a big role in attracting capital to the US, but tokenization could add to this: by making US assets more attractive and more accessible.",
+        "spans": [
+          "TINA is already playing a big role in attracting capital to the US, but tokenization",
+          "could add to this: by making US assets more attractive and more accessible."
+        ]
+      },
+      "output": {
+        "id": "t11",
+        "spans": [
+          "TINA已在吸引资本流向美国方面发挥重要作用，但代币化",
+          "可能进一步放大这一点：通过使美国资产更具吸引力且更易获取。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t12",
+        "page": 10,
+        "fullText": "First, on attractiveness. The collateral implications of holding US assets on chain could be very attractive for investors. Fed Governor Cook noted in a speech that the most significant benefit of tokenization would be implications for capital and liquidity management for institutions. A tokenized US asset becomes more liquid and deployable, and capital and cash thus becomes more productive. In simple terms, you are more likely to hold a tokenized US equity or bond instead of cash, if you can easily repo your tokenized asset on chain when you need liquidity. If the value of US assets is going up, the cost of capital for US firms is going down. The improved collateral velocity of tokenized assets could be another superpower for US assets, and another arrow in the quiver of US capital attractiveness.",
+        "spans": [
+          "First, on attractiveness.",
+          " The collateral implications of holding US assets on chain could be very attractive for investors. Fed Governor Cook noted in a speech that the most significant benefit of tokenization would be implications for capital and liquidity management for institutions. A tokenized US asset becomes more liquid and deployable, and capital and cash thus becomes more productive. In simple terms, you are more likely to hold a tokenized US equity or bond instead of cash, if you can easily repo your tokenized asset on chain when you need liquidity. If the value of US assets is going up, the cost of capital for US firms is going down. ",
+          "The",
+          "improved collateral velocity of tokenized assets could be another superpower for",
+          "US assets, and another arrow in the quiver of US capital attractiveness."
+        ]
+      },
+      "output": {
+        "id": "t12",
+        "spans": [
+          "第一，关于吸引力。",
+          "在链上持有美国资产所带来的抵押品影响对投资者可能非常有吸引力。美联储理事库克在一次演讲中指出，代币化最重要的好处将是对机构资本和流动性管理的影响。代币化的美国资产变得更具流动性和可部署性，资本和现金也因此变得更具生产力。简单来说，如果你在需要流动性时能够轻松地在链上对代币化资产进行回购，你更可能持有代币化的美国股票或债券，而不是现金。如果美国资产的价值正在上升，美国企业的资本成本就在下降。",
+          "代币化资产",
+          "抵押品流通速度的改善可能成为",
+          "美国资产的又一项超级力量，也是美国资本吸引力之箭袋中的又一支箭。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t13",
+        "page": 10,
+        "fullText": "Second, on accessibility. We had argued that stablecoins could give anyone with an internet connection access to the dollar on chain. Asset tokenization could do the same for US assets . In a world in which US equities and bonds are trading 24/7, with instant settlement and much lower costs and frictions, this could have dramatic knock-on effects on global behaviour, particularly for retail investors that could find access much easier. We find it notable that NASDAQ openly acknowledged that \"the investor base of public equities has the potential to expand as markets remain open across multiple time zones, making it increasingly important to have modern tools for public issuers to engage with investors worldwide.” Tokenization need not also be limited to equities and bonds. One can imagine a world in which a person with even $1 in a place 10,000 miles away could own a tiny fraction of a tokenized Times Square on chain.",
+        "spans": [
+          "Second, on accessibility.",
+          " We had argued that stablecoins could give anyone with an internet connection access to the dollar on chain. Asset tokenization could do the same for US assets ",
+          ". In a world in which US equities and bonds are trading 24/7,",
+          "with instant settlement and much lower costs and frictions, this could have",
+          "dramatic knock-on effects on global behaviour, particularly for retail investors",
+          "that could find access much easier.",
+          " We find it notable that NASDAQ openly acknowledged that \"the investor base of public equities has the potential to expand as markets remain open across multiple time zones, making it increasingly important to have modern tools for public issuers to engage with investors worldwide.” Tokenization need not also be limited to equities and bonds. One can imagine a world in which a person with even $1 in a place 10,000 miles away could own a tiny fraction of a tokenized Times Square on chain."
+        ]
+      },
+      "output": {
+        "id": "t13",
+        "spans": [
+          "第二，关于可及性。",
+          "我们曾提出，稳定币可以让任何有互联网连接的人在链上获取美元。资产代币化对美国资产也可以做到同样的事情",
+          "。在美国股票和债券24/7交易的世界里，",
+          "凭借即时结算以及大幅降低的成本和摩擦，这可能",
+          "对全球行为产生巨大的连锁反应，尤其是对散户投资者",
+          "而言获取渠道可能变得容易得多。",
+          "我们发现值得注意的是，纳斯达克公开承认：“随着市场在多个时区保持开放，公开上市股票的投资者基础有可能扩大，这使得公开上市发行人拥有与全球投资者互动的现代工具变得日益重要。”代币化也不必仅限于股票和债券。可以想象这样一个世界：一个身处10,000英里之外、哪怕只有1美元的人，也可以在链上拥有一小部分代币化的时代广场。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t14",
+        "page": 10,
+        "fullText": "From an FX perspective, if tokenization succeeds in making US assets more attractive and accessible, this could help attract private capital flows. It is perhaps not surprising that the US is leveraging the power of technology - both AI and blockchain - to attract more foreign private capital at a time when US geopolitical leadership could be under pressure (see important examples here, here, and here) and crucially when US fiscal deficits have been widening. Both increase the need for alternative sources of private sector funding. The US is arguably going \"all-in\" on private capital to offset public sector vulnerabilities.",
+        "spans": [
+          "From an FX perspective, if tokenization succeeds in making US assets more",
+          "attractive and accessible, this could help attract private capital flows.",
+          " It is perhaps not surprising that the US is leveraging the power of technology - both AI and blockchain - to attract more foreign private capital at a time when US geopolitical leadership could be under pressure (see important examples here, here, and here) and crucially when US fiscal deficits have been widening. Both increase the need for alternative sources of private sector funding. ",
+          "The US is arguably going \"all-in\"",
+          "on private capital to offset public sector vulnerabilities."
+        ]
+      },
+      "output": {
+        "id": "t14",
+        "spans": [
+          "从外汇角度看，如果代币化成功使美国资产更具",
+          "吸引力和可及性，这可能有助于吸引私人资本流动。",
+          "或许并不令人意外的是，美国正在利用技术的力量——包括人工智能和区块链——来吸引更多外国私人资本，而此时美国的地缘政治领导地位可能面临压力（参见此处、此处和此处的重要例子），并且关键的是，美国财政赤字一直在扩大。两者都加大了对替代性私营部门资金来源的需求。",
+          "可以说，美国正在“全力投入”",
+          "私人资本，以抵消公共部门的脆弱性。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t15",
+        "page": 11,
+        "fullText": "But lowering the hurdles for inbound capital, also exposes the US to capital going out. Tokenization would meaningfully increase capital mobility, in and out of US assets. The shift in US funding towards private sector, potentially shorter-term flows into equities - motivated largely by technology returns - will make the dollar riskier, more equity sensitive, and leveraged to the AI race. We have covered in earlier research how the dollar's historical properties of diversifying equity risk could be waning, with the dollar likely to become more positively correlated to risk. If for instance, AI proves uneconomical or the US starts to fall behind in the AI race, the dollar could be very exposed.",
+        "spans": [
+          "But lowering the hurdles for inbound capital, also exposes the US to capital going",
+          "out.",
+          " Tokenization would meaningfully increase capital mobility, in and out of US assets. The shift in US funding towards private sector, potentially shorter-term flows into equities - motivated largely by technology returns - will make the dollar riskier, more equity sensitive, and leveraged to the AI race. We have covered in earlier research how the dollar's historical properties of diversifying equity risk could be waning, with the dollar likely to become more positively correlated to risk. If for instance, AI proves uneconomical or the US starts to fall behind in the AI race, the dollar could be very exposed."
+        ]
+      },
+      "output": {
+        "id": "t15",
+        "spans": [
+          "但降低入境资本的门槛，也使美国面临资本",
+          "外流。代币化将显著提高资本流动性，包括进出美国资产的资本流动。美国融资转向私人部门，可能更多是流入股票的较短期资金——主要由科技回报驱动——这将使美元风险更高、对股票更敏感，并更受制于人工智能竞赛。我们在早前研究中已经讨论过，美元历来分散股票风险的历史属性可能正在减弱，美元与风险的相关性可能变得更偏正相关。例如，如果人工智能被证明不经济，或美国开始在人工智能竞赛中落后，美元可能会非常脆弱。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t16",
+        "page": 11,
+        "fullText": "Figure 8: The US is increasing reliance on private capital -motivated by technology leadership - at a time of growing public sector vulnerability",
+        "spans": [
+          "Figure 8: The US is increasing reliance on private capital -motivated by technology leadership - at a time of growing public sector vulnerability"
+        ]
+      },
+      "output": {
+        "id": "t16",
+        "spans": [
+          "图8：美国正越来越依赖私人资本——其动力来自技术领先地位——而公共部门的脆弱性却在日益加剧"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t17",
+        "page": 11,
+        "fullText": "Source : Deutsche Bank, Federal Reserve Bank of St Louis, CBO",
+        "spans": [
+          "Source : Deutsche Bank, Federal Reserve Bank of St Louis, CBO"
+        ]
+      },
+      "output": {
+        "id": "t17",
+        "spans": [
+          "来源：德意志银行、圣路易斯联邦储备银行、CBO"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t18",
+        "page": 11,
+        "fullText": "Figure 9: The dollar is becoming a weaker diversifier for equity risk",
+        "spans": [
+          "Figure 9: The dollar is becoming a weaker diversifier for equity risk"
+        ]
+      },
+      "output": {
+        "id": "t18",
+        "spans": [
+          "图9：美元作为股票风险分散器的效力正在减弱"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t19",
+        "page": 11,
+        "fullText": "Source : Deutsche Bank, Haver Analytics, Bloomberg Finance LP",
+        "spans": [
+          "Source : Deutsche Bank, Haver Analytics, Bloomberg Finance LP"
+        ]
+      },
+      "output": {
+        "id": "t19",
+        "spans": [
+          "来源：德意志银行、Haver Analytics、Bloomberg Finance LP"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t20",
+        "page": 11,
+        "fullText": "Europe is on board, but China is taking a very different approach",
+        "spans": [
+          "Europe is on board, but China is taking a very different approach"
+        ]
+      },
+      "output": {
+        "id": "t20",
+        "spans": [
+          "欧洲已参与其中，但中国正采取非常不同的做法"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t21",
+        "page": 11,
+        "fullText": "How does the highly enabling regulatory environment towards tokenization in the US compare with the other major economic blocs, namely Europe and China?",
+        "spans": [
+          "How does the highly enabling regulatory environment towards tokenization in the US compare with the other major economic blocs, namely Europe and China?"
+        ]
+      },
+      "output": {
+        "id": "t21",
+        "spans": [
+          "美国针对代币化的高度赋能监管环境，与欧洲和中国等其他主要经济集团相比如何？"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t22",
+        "page": 11,
+        "fullText": "Europe has been receptive to the opportunity presented by tokenization. Europe's DLT Pilot Regime introduced a regulatory sandbox for institutions to test the trading and settlement of tokenized securities on DLT as early as March 2023, even earlier than the US. ECB Governor Lagarde has noted that tokenization offers the prospect for Europe to \"tackle the fragmentation that has held us back for decades.\" Note that Europe has over 30 central securities depositories across the union. An integrated market for tokenized assets could allow Europe to \"leapfrog the fragmentation of existing legacy systems\" (ECB). Europe has also embraced the role of tokenized securities as collateral, with DLT assets held in European CSD's eligible as collateral at Euroclear from March 2026. This puts digital assets on the same footing as traditional ones in Europe.",
+        "spans": [
+          "Europe has been receptive to the opportunity presented by tokenization.",
+          " Europe's DLT Pilot Regime introduced a regulatory sandbox for institutions to test the trading and settlement of tokenized securities on DLT as early as March 2023, even earlier than the US. ECB Governor Lagarde has noted that tokenization offers the prospect for Europe to \"tackle the fragmentation that has held us back for decades.\" Note that Europe has over 30 central securities depositories across the union. An integrated market for tokenized assets could allow Europe to \"leapfrog the fragmentation of existing legacy systems\" (ECB). Europe has also embraced the role of tokenized securities as collateral, with DLT assets held in European CSD's eligible as collateral at Euroclear from March 2026. This puts digital assets on the same footing as traditional ones in Europe."
+        ]
+      },
+      "output": {
+        "id": "t22",
+        "spans": [
+          "欧洲一直对代币化带来的机遇持欢迎态度。",
+          "欧洲的DLT试点制度早在2023年3月就为机构引入了监管沙盒，以测试在DLT上交易和结算代币化证券，甚至比美国还早。欧洲央行行长拉加德指出，代币化使欧洲有望“解决数十年来拖累我们的碎片化问题”。请注意，欧洲有超过30家中央证券存管机构。一个整合的代币化资产市场可能使欧洲得以“跨越现有遗留系统的碎片化”（欧洲央行）。欧洲也接受了代币化证券作为抵押品的作用：从2026年3月起，存放于欧洲CSD的DLT资产可在Euroclear作为合格抵押品。这使数字资产在欧洲与传统资产处于同等地位。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.4",
+      "source": {
+        "id": "t23",
+        "page": 11,
+        "fullText": "Where Europe sits apart from the US is perhaps in: the scale of its crypto ambitions, an explicit commitment to retaining a two-tier monetary system with central bank money as the final settlement asset, and the size of the AI economy itself. Europe is alive to the opportunities presented by tokenization for market unification - an important step to increasing Europe's capital market attractiveness, but the US arguably has more clearly stated ambitions to become \"the crypto capital of the world\". Moreover, Europe appears committed to keeping central bank money as the final settlement instrument between financial institutions even in a tokenized world, with initiatives like Pontes and Appia underlying this. In the US, it",
+        "spans": [
+          "Where Europe sits apart from the US is perhaps in: the scale of its crypto",
+          "ambitions, an explicit commitment to retaining a two-tier monetary system with",
+          "central bank money as the final settlement asset, and the size of the AI economy",
+          "itself.",
+          " Europe is alive to the opportunities presented by tokenization for market unification - an important step to increasing Europe's capital market attractiveness, but the US arguably has more clearly stated ambitions to become \"the crypto capital of the world\". Moreover, Europe appears committed to keeping central bank money as the final settlement instrument between financial institutions even in a tokenized world, with initiatives like Pontes and Appia underlying this. In the US, it"
+        ]
+      },
+      "output": {
+        "id": "t23",
+        "spans": [
+          "欧洲与美国的不同之处或许在于：其加密货币",
+          "雄心的规模、明确承诺保留一个双层货币体系，该体系以",
+          "中央银行货币作为最终结算资产，以及人工智能经济",
+          "本身的规模。",
+          "欧洲意识到代币化对市场统一带来的机遇——这是提升欧洲资本市场吸引力的重要一步，但可以说美国更明确地表达了成为“世界加密货币之都”的雄心。此外，欧洲似乎致力于即使在一个代币化的世界中，仍将中央银行货币作为金融机构之间的最终结算工具，Pontes和Appia等倡议正是其基础。在美国，它"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t0",
+        "page": 5,
+        "fullText": "The two forces of tokenized money and tokenized assets are themselves highly symbiotic. The existence of tokenized assets should widen the appeal of holding tokenized money like stablecoins, that can then be more easily deployed for returns and yields \"on chain\", without needing to be moved off-chain back into fiat currency to invest in traditional assets. Both stablecoins and tokenized bank deposits could become important means of payment for tokenized assets, with a meaningful impact on the settlement process. We will explore the nuances of this in a forthcoming FX Special Report on Programmable Money.",
+        "spans": [
+          "The two forces of tokenized money and tokenized assets are themselves highly",
+          "symbiotic.",
+          " The existence of tokenized assets should widen the appeal of holding tokenized money like stablecoins, that can then be more easily deployed for returns and yields \"on chain\", without needing to be moved off-chain back into fiat currency to invest in traditional assets. Both stablecoins and tokenized bank deposits could become important means of payment for tokenized assets, with a meaningful impact on the settlement process. We will explore the nuances of this in a forthcoming FX Special Report on Programmable Money."
+        ]
+      },
+      "output": {
+        "id": "t0",
+        "spans": [
+          "代币化货币与代币化资产这两股力量本身高度",
+          "共生。",
+          "代币化资产的存在应当会扩大持有代币化货币（如稳定币）的吸引力，这些货币随后可以更容易地在“链上”用于获取回报和收益，而无需转移到链下并换回法定货币来投资传统资产。稳定币和代币化银行存款都可能成为代币化资产的重要支付手段，并对结算过程产生重要影响。我们将在即将发布的关于可编程货币的外汇特别报告中探讨其中的细微差别。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t1",
+        "page": 5,
+        "fullText": "From a macro perspective, we argue that US tokenization ambitions are deeply linked to supporting capital inflows into the US. Our earlier research on stablecoins discussed how they could support the diversification of dollar debt to private sector holders. Not only did the GENIUS Act introduce 1:1 reserve backing requirements for dollar stablecoin issuance, that helps power demand for front-end US T-bills; more importantly, if stablecoins help keep the world paying in dollars, they help retain the role of the dollar as a private sector savings instrument, which could help demand for assets like longer-dated Treasuries. If stablecoins are now combined with a wider universe of tokenized assets, this could encourage demand for many more US assets. This should help what we have termed a \"geopolitics-to-technology funding swap\". The US is moving away from attracting official, long-term, geopolitically motivated capital flows, towards private sector, shorter-term, technology motivated capital.",
+        "spans": [
+          "From a macro perspective, we argue that US tokenization ambitions are deeply",
+          "linked to supporting capital inflows into the US.",
+          " Our earlier research on stablecoins discussed how they could support the diversification of dollar debt to private sector holders. Not only did the GENIUS Act introduce 1:1 reserve backing requirements for dollar stablecoin issuance, that helps power demand for front-end US T-bills; more importantly, if stablecoins help keep the world paying in dollars, they help retain the role of the dollar as a private sector savings instrument, which could help demand for assets like longer-dated Treasuries. If stablecoins are now combined with a wider universe of tokenized assets, this could encourage demand for many more US assets. This should help what we have termed a \"geopolitics-to-technology funding swap\". The US is moving away from attracting official, long-term, geopolitically motivated capital flows, towards private sector, shorter-term, technology motivated capital."
+        ]
+      },
+      "output": {
+        "id": "t1",
+        "spans": [
+          "从宏观角度看，我们认为美国的代币化雄心",
+          "与支持资本流入美国深度相关。",
+          "我们此前关于稳定币的研究讨论了稳定币如何支持美元债务向私人部门持有者分散。GENIUS Act 不仅为美元稳定币发行引入了1:1储备支持要求，这有助于提振对短端美国国库券的需求；更重要的是，如果稳定币有助于让世界继续用美元支付，它们就有助于维持美元作为私人部门储蓄工具的角色，而这可能有助于提振对较长期国债等资产的需求。如果稳定币现在与更广泛的代币化资产领域相结合，这可能会鼓励对更多美国资产的需求。这应有助于实现我们所谓的“地缘政治到技术的融资置换”。美国正在从吸引官方的、长期的、受地缘政治动机驱动的资本流动，转向私人部门的、期限较短的、受技术动机驱动的资本。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t2",
+        "page": 5,
+        "fullText": "America's full-hearted embrace of asset tokenization - compared with China's turn away from it - can be understood in the context of both the AI race and the relative external funding position of both states. If the US is taking a capital-focused approach to the AI race, with a starting point of twin deficits, the US will naturally benefit from lowering the hurdles for foreign and private capital as much as possible. That is indeed what it is doing.",
+        "spans": [
+          "America's full-hearted embrace of asset tokenization - compared with China's",
+          "turn away from it - can be understood in the context of both the AI race and the",
+          "relative external funding position of both states. If the US is taking a capital-focused approach to the AI race, with a starting point of twin deficits, the US will",
+          "naturally benefit from lowering the hurdles for foreign and private capital as much",
+          "as possible. That is indeed what it is doing."
+        ]
+      },
+      "output": {
+        "id": "t2",
+        "spans": [
+          "美国对资产代币化的全心全意拥抱——与中国对其的",
+          "回避相比——可以从人工智能竞赛以及两国",
+          "相对的外部融资状况来理解。如果美国在人工智能竞赛中采取以资本为重点的路径，并以双赤字为起点，那么美国将",
+          "自然受益于尽可能降低外国和私人资本面临的",
+          "门槛。这确实正是它正在做的事情。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t3",
+        "page": 5,
+        "spans": [
+          "Part 2: America embraces Asset Tokenization"
+        ]
+      },
+      "output": {
+        "id": "t3",
+        "spans": [
+          "第二部分：美国拥抱资产代币化"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t4",
+        "page": 5,
+        "fullText": "We begin with a definition for asset tokenization, borrowing from the DTCC, the custodian for close to $115 trillion in US assets and an organization that finds itself at forefront of this development. Asset tokenization is the \"process of converting ownership rights to a financial asset—such as stocks, bonds or real estate—into a digital token recorded on a blockchain. These tokens represent the same legal rights as the original asset but can be transferred, tracked and managed digitally. \" They note that tokenization introduces new capabilities, from fractional ownership, faster cross-border transfers, transparent records and smart contracts. In a tokenized world, instead of waiting days for a U.S. Treasury bond to settle through multiple intermediaries, a tokenized version could settle in minutes. Also see \"Asset Tokenization 101\" from the DB Research Institute here.",
+        "spans": [
+          "We begin with a definition for asset tokenization, borrowing from the DTCC, the custodian for close to $115 trillion in US assets and an organization that finds itself at forefront of this development. ",
+          "Asset tokenization is the \"process of converting",
+          "ownership rights to a financial asset—such as stocks, bonds or real estate—into",
+          "a digital token recorded on a blockchain. These tokens represent the same legal",
+          "rights as the original asset but can be transferred, tracked and managed",
+          "digitally.",
+          " \" They note that tokenization introduces new capabilities, from fractional ownership, faster cross-border transfers, transparent records and smart contracts. In a tokenized world, instead of waiting days for a U.S. Treasury bond to settle through multiple intermediaries, a tokenized version could settle in minutes. Also see \"Asset Tokenization 101\" from the DB Research Institute here."
+        ]
+      },
+      "output": {
+        "id": "t4",
+        "spans": [
+          "我们首先从资产代币化的定义谈起，借鉴DTCC的定义；DTCC托管着近115万亿美元的美国资产，并且正处于这一发展的前沿。",
+          "资产代币化是“将",
+          "金融资产——例如股票、债券或房地产——的所有权转换为",
+          "记录在区块链上的数字代币的过程。这些代币代表与原始资产相同的法律",
+          "权利，但可以转让、跟踪和管理",
+          "，并以数字化方式完成。",
+          "”他们指出，代币化引入了新能力，从部分所有权、更快的跨境转账、透明记录到智能合约。在代币化世界中，不必等待数日让美国国债通过多个中介机构结算，代币化版本可以在几分钟内结算。另请参见此处DB Research Institute的“Asset Tokenization 101”。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t5",
+        "page": 5,
+        "spans": [
+          "Only around $40bn of real-world assets have been tokenized to date, but the size of the tokenized asset universe is expected to grow much further and faster from here given adoption by traditional finance that is just getting underway."
+        ]
+      },
+      "output": {
+        "id": "t5",
+        "spans": [
+          "迄今为止，仅有约400亿美元的现实世界资产已被代币化，但鉴于传统金融的应用才刚刚开始，代币化资产领域的规模预计将由此实现更大幅度和更快的增长。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t6",
+        "page": 5,
+        "spans": [
+          "In Part 1 of this paper we explored the macro motivations for America's embrace of tokenization: to reduce the hurdles for foreign capital to flow into the US and fund its AI ambitions in an increasingly competitive and existential AI race. In this section, we look at some of the more micro motivations for tokenization, and how they come together."
+        ]
+      },
+      "output": {
+        "id": "t6",
+        "spans": [
+          "在本文第一部分，我们探讨了美国拥抱代币化的宏观动机：降低外国资本流入美国的障碍，并在日益激烈且关乎存亡的AI竞赛中为其AI雄心提供资金。在本节中，我们将考察代币化的一些更微观的动机，以及它们如何共同发挥作用。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t7",
+        "page": 10,
+        "spans": [
+          "Part 3: The future of the dollar, imbalances, and capitalism"
+        ]
+      },
+      "output": {
+        "id": "t7",
+        "spans": [
+          "第三部分：美元、失衡与资本主义的未来"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t8",
+        "page": 10,
+        "spans": [
+          "In this final section, we look at how the AI race and approach to tokenization could impact the dollar, and how it might shape the future of global imbalances and capitalism itself."
+        ]
+      },
+      "output": {
+        "id": "t8",
+        "spans": [
+          "在最后一节中，我们将考察AI竞赛和对代币化的处理方式可能如何影响美元，以及它可能如何塑造全球失衡和资本主义本身的未来。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t9",
+        "page": 10,
+        "spans": [
+          "Tokenization meets TINA"
+        ]
+      },
+      "output": {
+        "id": "t9",
+        "spans": [
+          "代币化遇上TINA"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t10",
+        "page": 10,
+        "spans": [
+          "US equities already account for more than 50% of global equity market capitalization, and US Treasuries for more than half of OECD sovereign debt. For many investors, this gives US assets \"There is No Alternative\" status, popularly known as TINA: investors have no alternative but to hold assets which are such a large part of the global market portfolio. The position of US companies in the AI race thus far has further contributed to TINA, with investors compelled to have exposure to technology which could change the world. The ultimate outcome of the AI race will no doubt play an enormous role in whether the US' share of the global market portfolio grows or shrinks: it is not just how earnings and valuation multiples evolve, but also how terminal values of the corporate sector could change, and how debt sustainability could be impacted."
+        ]
+      },
+      "output": {
+        "id": "t10",
+        "spans": [
+          "美国股票已占全球股票市值的50%以上，美国国债占OECD主权债务的一半以上。对许多投资者而言，这赋予了美国资产“别无选择”的地位，即俗称的TINA：投资者别无选择，只能持有在全球市场投资组合中占如此大比重的资产。迄今为止，美国公司在AI竞赛中的位置进一步助推了TINA，投资者被迫配置可能改变世界的技术。AI竞赛的最终结果无疑将在美国在全球市场投资组合中的份额是增长还是萎缩方面发挥巨大作用：这不仅关乎盈利和估值倍数如何演变，还关乎企业部门的终值可能如何变化，以及债务可持续性可能如何受到影响。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t11",
+        "page": 10,
+        "fullText": "TINA is already playing a big role in attracting capital to the US, but tokenization could add to this: by making US assets more attractive and more accessible.",
+        "spans": [
+          "TINA is already playing a big role in attracting capital to the US, but tokenization",
+          "could add to this: by making US assets more attractive and more accessible."
+        ]
+      },
+      "output": {
+        "id": "t11",
+        "spans": [
+          "TINA已在吸引资本流入美国方面发挥重要作用，但代币化",
+          "可能进一步推动这一点：使美国资产更具吸引力、更易获取。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t12",
+        "page": 10,
+        "fullText": "First, on attractiveness. The collateral implications of holding US assets on chain could be very attractive for investors. Fed Governor Cook noted in a speech that the most significant benefit of tokenization would be implications for capital and liquidity management for institutions. A tokenized US asset becomes more liquid and deployable, and capital and cash thus becomes more productive. In simple terms, you are more likely to hold a tokenized US equity or bond instead of cash, if you can easily repo your tokenized asset on chain when you need liquidity. If the value of US assets is going up, the cost of capital for US firms is going down. The improved collateral velocity of tokenized assets could be another superpower for US assets, and another arrow in the quiver of US capital attractiveness.",
+        "spans": [
+          "First, on attractiveness.",
+          " The collateral implications of holding US assets on chain could be very attractive for investors. Fed Governor Cook noted in a speech that the most significant benefit of tokenization would be implications for capital and liquidity management for institutions. A tokenized US asset becomes more liquid and deployable, and capital and cash thus becomes more productive. In simple terms, you are more likely to hold a tokenized US equity or bond instead of cash, if you can easily repo your tokenized asset on chain when you need liquidity. If the value of US assets is going up, the cost of capital for US firms is going down. ",
+          "The",
+          "improved collateral velocity of tokenized assets could be another superpower for",
+          "US assets, and another arrow in the quiver of US capital attractiveness."
+        ]
+      },
+      "output": {
+        "id": "t12",
+        "spans": [
+          "首先，关于吸引力。",
+          "在链上持有美国资产的抵押品影响可能对投资者非常有吸引力。美联储理事Cook在一次演讲中指出，代币化最显著的好处将是对机构的资本和流动性管理的影响。代币化的美国资产变得更具流动性和可部署性，资本和现金因此变得更具生产力。简而言之，如果你在需要流动性时能够轻松地在链上对自己的代币化资产进行回购，你就更有可能持有代币化的美国股票或债券，而不是现金。如果美国资产的价值上升，美国企业的资本成本就会下降。",
+          "这种",
+          "代币化资产抵押品流转速度的提升可能成为",
+          "美国资产的又一种超级优势，也是美国资本吸引力箭袋中的又一支箭。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t13",
+        "page": 10,
+        "fullText": "Second, on accessibility. We had argued that stablecoins could give anyone with an internet connection access to the dollar on chain. Asset tokenization could do the same for US assets . In a world in which US equities and bonds are trading 24/7, with instant settlement and much lower costs and frictions, this could have dramatic knock-on effects on global behaviour, particularly for retail investors that could find access much easier. We find it notable that NASDAQ openly acknowledged that \"the investor base of public equities has the potential to expand as markets remain open across multiple time zones, making it increasingly important to have modern tools for public issuers to engage with investors worldwide.” Tokenization need not also be limited to equities and bonds. One can imagine a world in which a person with even $1 in a place 10,000 miles away could own a tiny fraction of a tokenized Times Square on chain.",
+        "spans": [
+          "Second, on accessibility.",
+          " We had argued that stablecoins could give anyone with an internet connection access to the dollar on chain. Asset tokenization could do the same for US assets ",
+          ". In a world in which US equities and bonds are trading 24/7,",
+          "with instant settlement and much lower costs and frictions, this could have",
+          "dramatic knock-on effects on global behaviour, particularly for retail investors",
+          "that could find access much easier.",
+          " We find it notable that NASDAQ openly acknowledged that \"the investor base of public equities has the potential to expand as markets remain open across multiple time zones, making it increasingly important to have modern tools for public issuers to engage with investors worldwide.” Tokenization need not also be limited to equities and bonds. One can imagine a world in which a person with even $1 in a place 10,000 miles away could own a tiny fraction of a tokenized Times Square on chain."
+        ]
+      },
+      "output": {
+        "id": "t13",
+        "spans": [
+          "第二，关于可及性。",
+          "我们曾提出，稳定币可以让任何拥有互联网连接的人在链上获得美元。资产代币化对美国资产也能起到同样作用",
+          "。在美国股票和债券24/7交易的世界里，",
+          "凭借即时结算以及低得多的成本和摩擦，这可能产生",
+          "对全球行为的巨大连锁反应，尤其是对散户投资者而言，",
+          "他们可能会发现获取途径容易得多。",
+          "我们认为值得注意的是，纳斯达克公开承认，“随着市场在多个时区保持开放，公开上市股票的投资者基础有可能扩大，这使得公开上市发行人拥有现代化工具以接触全球投资者变得日益重要。”代币化也不必仅限于股票和债券。可以想象这样一个世界：一个身处10,000英里之外、哪怕只有1美元的人，也能在链上拥有一小部分代币化的时代广场。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t14",
+        "page": 10,
+        "fullText": "From an FX perspective, if tokenization succeeds in making US assets more attractive and accessible, this could help attract private capital flows. It is perhaps not surprising that the US is leveraging the power of technology - both AI and blockchain - to attract more foreign private capital at a time when US geopolitical leadership could be under pressure (see important examples here, here, and here) and crucially when US fiscal deficits have been widening. Both increase the need for alternative sources of private sector funding. The US is arguably going \"all-in\" on private capital to offset public sector vulnerabilities.",
+        "spans": [
+          "From an FX perspective, if tokenization succeeds in making US assets more",
+          "attractive and accessible, this could help attract private capital flows.",
+          " It is perhaps not surprising that the US is leveraging the power of technology - both AI and blockchain - to attract more foreign private capital at a time when US geopolitical leadership could be under pressure (see important examples here, here, and here) and crucially when US fiscal deficits have been widening. Both increase the need for alternative sources of private sector funding. ",
+          "The US is arguably going \"all-in\"",
+          "on private capital to offset public sector vulnerabilities."
+        ]
+      },
+      "output": {
+        "id": "t14",
+        "spans": [
+          "从外汇角度看，如果代币化成功地使美国资产更具",
+          "吸引力和可及性，这可能有助于吸引私人资本流动。",
+          "或许并不令人意外的是，美国正在利用技术的力量——包括人工智能和区块链——来吸引更多外国私人资本，而此时美国的地缘政治领导地位可能面临压力（见此处、此处和此处的重要示例），更关键的是，美国财政赤字一直在扩大。两者都增加了对私营部门替代资金来源的需求。",
+          "可以说，美国正在“全力投入”",
+          "私人资本，以抵消公共部门的脆弱性。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t15",
+        "page": 11,
+        "fullText": "But lowering the hurdles for inbound capital, also exposes the US to capital going out. Tokenization would meaningfully increase capital mobility, in and out of US assets. The shift in US funding towards private sector, potentially shorter-term flows into equities - motivated largely by technology returns - will make the dollar riskier, more equity sensitive, and leveraged to the AI race. We have covered in earlier research how the dollar's historical properties of diversifying equity risk could be waning, with the dollar likely to become more positively correlated to risk. If for instance, AI proves uneconomical or the US starts to fall behind in the AI race, the dollar could be very exposed.",
+        "spans": [
+          "But lowering the hurdles for inbound capital, also exposes the US to capital going",
+          "out.",
+          " Tokenization would meaningfully increase capital mobility, in and out of US assets. The shift in US funding towards private sector, potentially shorter-term flows into equities - motivated largely by technology returns - will make the dollar riskier, more equity sensitive, and leveraged to the AI race. We have covered in earlier research how the dollar's historical properties of diversifying equity risk could be waning, with the dollar likely to become more positively correlated to risk. If for instance, AI proves uneconomical or the US starts to fall behind in the AI race, the dollar could be very exposed."
+        ]
+      },
+      "output": {
+        "id": "t15",
+        "spans": [
+          "但降低流入资本的门槛，也使美国面临资本",
+          "外流。",
+          "代币化将显著提高资本流动性，包括流入和流出美国资产。美国融资向私营部门转移，可能是流入股票的更短期资金——主要受技术回报驱动——这将使美元风险更高、对股票更敏感，并更受人工智能竞赛的牵动。我们在先前研究中讨论过，美元分散股票风险的历史属性可能正在减弱，美元与风险的正相关性可能增强。例如，如果人工智能被证明不经济，或者美国在人工智能竞赛中开始落后，美元可能会非常脆弱。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t16",
+        "page": 11,
+        "spans": [
+          "Figure 8: The US is increasing reliance on private capital -motivated by technology leadership - at a time of growing public sector vulnerability"
+        ]
+      },
+      "output": {
+        "id": "t16",
+        "spans": [
+          "图8：在公共部门脆弱性不断加剧之际，美国正日益依赖私人资本——其动力来自技术领导地位"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t17",
+        "page": 11,
+        "spans": [
+          "Source : Deutsche Bank, Federal Reserve Bank of St Louis, CBO"
+        ]
+      },
+      "output": {
+        "id": "t17",
+        "spans": [
+          "来源：德意志银行、圣路易斯联邦储备银行、CBO"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t18",
+        "page": 11,
+        "spans": [
+          "Figure 9: The dollar is becoming a weaker diversifier for equity risk"
+        ]
+      },
+      "output": {
+        "id": "t18",
+        "spans": [
+          "图9：美元作为股票风险分散工具的作用正在减弱"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t19",
+        "page": 11,
+        "spans": [
+          "Source : Deutsche Bank, Haver Analytics, Bloomberg Finance LP"
+        ]
+      },
+      "output": {
+        "id": "t19",
+        "spans": [
+          "来源：德意志银行、Haver Analytics、Bloomberg Finance LP"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t20",
+        "page": 11,
+        "spans": [
+          "Europe is on board, but China is taking a very different approach"
+        ]
+      },
+      "output": {
+        "id": "t20",
+        "spans": [
+          "欧洲已加入其中，但中国正采取截然不同的做法"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t21",
+        "page": 11,
+        "spans": [
+          "How does the highly enabling regulatory environment towards tokenization in the US compare with the other major economic blocs, namely Europe and China?"
+        ]
+      },
+      "output": {
+        "id": "t21",
+        "spans": [
+          "美国对代币化高度扶持的监管环境与其他主要经济集团，即欧洲和中国相比如何？"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t22",
+        "page": 11,
+        "spans": [
+          "Europe has been receptive to the opportunity presented by tokenization.",
+          " Europe's DLT Pilot Regime introduced a regulatory sandbox for institutions to test the trading and settlement of tokenized securities on DLT as early as March 2023, even earlier than the US. ECB Governor Lagarde has noted that tokenization offers the prospect for Europe to \"tackle the fragmentation that has held us back for decades.\" Note that Europe has over 30 central securities depositories across the union. An integrated market for tokenized assets could allow Europe to \"leapfrog the fragmentation of existing legacy systems\" (ECB). Europe has also embraced the role of tokenized securities as collateral, with DLT assets held in European CSD's eligible as collateral at Euroclear from March 2026. This puts digital assets on the same footing as traditional ones in Europe."
+        ]
+      },
+      "output": {
+        "id": "t22",
+        "spans": [
+          "欧洲一直对代币化带来的机遇持开放态度。",
+          "欧洲的DLT试点机制早在2023年3月就推出了监管沙盒，供机构测试代币化证券在DLT上的交易与结算，甚至比美国还早。欧洲央行行长拉加德指出，代币化为欧洲带来了“解决数十年来拖累我们的碎片化问题”的前景。请注意，整个欧盟有30多家中央证券存管机构。一个面向代币化资产的整合市场可以让欧洲“跨越现有遗留系统的碎片化”（欧洲央行）。欧洲还认可了代币化证券作为抵押品的作用：自2026年3月起，在欧洲CSD中持有的DLT资产可在Euroclear作为合格抵押品。这使数字资产在欧洲与传统资产处于同等地位。"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "source": {
+        "id": "t23",
+        "page": 11,
+        "fullText": "Where Europe sits apart from the US is perhaps in: the scale of its crypto ambitions, an explicit commitment to retaining a two-tier monetary system with central bank money as the final settlement asset, and the size of the AI economy itself. Europe is alive to the opportunities presented by tokenization for market unification - an important step to increasing Europe's capital market attractiveness, but the US arguably has more clearly stated ambitions to become \"the crypto capital of the world\". Moreover, Europe appears committed to keeping central bank money as the final settlement instrument between financial institutions even in a tokenized world, with initiatives like Pontes and Appia underlying this. In the US, it",
+        "spans": [
+          "Where Europe sits apart from the US is perhaps in: the scale of its crypto",
+          "ambitions, an explicit commitment to retaining a two-tier monetary system with",
+          "central bank money as the final settlement asset, and the size of the AI economy",
+          "itself.",
+          " Europe is alive to the opportunities presented by tokenization for market unification - an important step to increasing Europe's capital market attractiveness, but the US arguably has more clearly stated ambitions to become \"the crypto capital of the world\". Moreover, Europe appears committed to keeping central bank money as the final settlement instrument between financial institutions even in a tokenized world, with initiatives like Pontes and Appia underlying this. In the US, it"
+        ]
+      },
+      "output": {
+        "id": "t23",
+        "spans": [
+          "欧洲与美国的不同之处或许在于：其加密货币",
+          "雄心的规模、对保留以",
+          "中央银行货币作为最终结算资产的双层货币体系的明确承诺，以及AI经济",
+          "本身的规模。",
+          "欧洲敏锐地意识到代币化为市场一体化带来的机遇——这是提升欧洲资本市场吸引力的重要一步，但可以说，美国更明确地表达了成为“世界加密货币之都”的雄心。此外，欧洲似乎致力于即使在代币化世界中，仍将中央银行货币作为金融机构之间的最终结算工具，Pontes和Appia等倡议正为此提供支撑。在美国，它"
+        ]
+      }
+    }
+  ]
+}

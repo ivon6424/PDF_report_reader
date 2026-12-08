@@ -1,0 +1,54 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const { Store } = require('../electron/store.cjs');
+async function setup() {
+  const root = await fs.mkdtemp(path.join(path.resolve('tmp'), 'library-test-'));
+  const store = new Store(root); await store.init();
+  for (const id of ['a', 'b', 'c']) await store.write({ id, title: id, createdAt: '2026-10-11T01:00:00.000Z', comments: [{ body: '备注' }], notes: '笔记', chinese: { type: 'doc', content: [] }, chat: [{ text: '对话' }], pages: [] });
+  return store;
+}
+const ids = async store => (await store.list()).map(doc => doc.id);
+test('Library order is stable across edits, moves, new imports and restart; invalid moves leave it unchanged', async () => {
+  const store = await setup();
+  assert.deepEqual(await ids(store), ['c', 'b', 'a']);
+  await store.move('a', 'c'); assert.deepEqual(await ids(store), ['a', 'c', 'b']);
+  await store.write({ ...await store.read('b'), title: '已重命名' });
+  assert.deepEqual(await ids(store), ['a', 'c', 'b']);
+  await Promise.all([store.move('a', null), store.move('b', 'c')]);
+  assert.deepEqual(await ids(store), ['b', 'c', 'a']);
+  await assert.rejects(store.move('missing', 'c')); await assert.rejects(store.move('b', 'missing'));
+  assert.deepEqual(await ids(store), ['b', 'c', 'a']);
+  await store.write({ id: 'new', title: '新导入', createdAt: new Date().toISOString(), pages: [] });
+  const reopened = new Store(store.root); await reopened.init();
+  assert.deepEqual(await ids(reopened), ['new', 'b', 'c', 'a']);
+  await assert.rejects(store.move('../outside', null));
+});
+test('Delete waits for saves and preserves all assets and history; stale writes cannot resurrect deleted documents', async () => {
+  const store = await setup();
+  await store.move('b', 'c');
+  await fs.mkdir(path.join(store.folder('b'), 'assets'), { recursive: true });
+  await fs.writeFile(path.join(store.folder('b'), 'assets', 'page.png'), 'asset');
+  await fs.writeFile(path.join(store.folder('b'), 'original.pdf'), 'original');
+  const old = await store.read('b');
+  const saving = store.write({ ...old, notes: '删除前保存的编辑' }, { snapshot: true });
+  const removing = store.remove('b');
+  await Promise.all([saving, removing]);
+  assert.deepEqual(await ids(store), ['c', 'a']);
+  await assert.rejects(store.write(old), /回收站/);
+  await assert.rejects(store.read('b'));
+  const reopened = new Store(store.root); await reopened.init();
+  assert.deepEqual(await reopened.trashed(), [{ id: 'b', title: 'b' }]);
+  const restored = await reopened.restoreDeleted('b');
+  assert.equal(restored.notes, '删除前保存的编辑');
+  assert.deepEqual(restored.comments, old.comments); assert.deepEqual(restored.chinese, old.chinese); assert.deepEqual(restored.chat, old.chat);
+  assert.equal(await fs.readFile(path.join(reopened.folder('b'), 'assets', 'page.png'), 'utf8'), 'asset');
+  assert.equal(await fs.readFile(path.join(reopened.folder('b'), 'original.pdf'), 'utf8'), 'original');
+  assert.equal((await reopened.versions('b')).length, 1);
+  assert.deepEqual(await ids(reopened), ['b', 'c', 'a']);
+  await assert.rejects(reopened.restoreDeleted('b'), /已存在/);
+  await assert.rejects(reopened.remove('../outside'));
+  await assert.rejects(reopened.restoreDeleted('../outside'));
+  assert.deepEqual(await reopened.trashed(), []);
+});

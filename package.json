@@ -1,0 +1,74 @@
+{
+  "name": "local-reader",
+  "productName": "Local Reader",
+  "version": "0.5.20",
+  "description": "PDF 正文净化、文档 AI 对话、可预览修改与本地阅读标注",
+  "author": "Local Reader",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "package": "npm run build && electron-builder --win dir",
+    "test": "node --test tests/*.test.cjs",
+    "posttest": "node scripts/prune-tmp.cjs --hours=24",
+    "prune:tmp": "node scripts/prune-tmp.cjs",
+    "prune:tmp:apply": "node scripts/prune-tmp.cjs --hours=24 --apply",
+    "test:ui": "node tests/e2e.cjs",
+    "audit:disk": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/disk-audit.ps1 -Json output/disk-audit.json",
+    "clean": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/cleanup-builds.ps1 -IncludeTmp",
+    "clean:apply": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/cleanup-builds.ps1 -IncludeTmp -Apply"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.0.0",
+    "@tiptap/react": "^3.0.0",
+    "@tiptap/starter-kit": "^3.0.0",
+    "@tiptap/extension-highlight": "^3.0.0",
+    "@tiptap/extension-image": "^3.0.0",
+    "@tiptap/extension-table": "^3.0.0",
+    "lucide-react": "^0.468.0",
+    "marked": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/turndown": "^5.0.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "electron": "^41.0.0",
+    "electron-builder": "^26.0.0",
+    "playwright": "^1.56.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.0.0"
+  },
+  "build": {
+    "directories": {
+      "output": "release/v0.5.20"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "!electron/**/*.bak-*",
+      "package.json",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "extraResources": [
+      {
+        "from": "models",
+        "to": "models"
+      },
+      {
+        "from": "runtime/reader-worker",
+        "to": "worker"
+      }
+    ],
+    "win": {
+      "target": "dir"
+    }
+  }
+}
