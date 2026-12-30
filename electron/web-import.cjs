@@ -70,6 +70,29 @@ function userAgent() {
 // lives in data-src (WeChat articles) or srcset. Text hidden by an inline
 // visibility rule is revealed, otherwise Readability drops a whole article body.
 function liftLazyImages() {
+  // Media-only shells are unwrapped first. Readability drops <div> blocks whose
+  // class it reads as boilerplate (its negative list includes "media"), and many
+  // layouts wrap each <figure> in a text-free layout div such as "media-column";
+  // the picture and its caption disappear with the wrapper. Lifting the figure
+  // one level keeps both. The test is purely structural: no site or class names.
+  const MEDIA_TAGS = new Set(['FIGURE', 'PICTURE', 'IMG', 'VIDEO', 'AUDIO', 'SVG', 'CANVAS', 'IFRAME', 'EMBED', 'OBJECT']);
+  const mediaOnly = node => {
+    if (node.tagName !== 'DIV' && node.tagName !== 'SECTION') return false;
+    let children = 0;
+    for (const child of node.childNodes) {
+      if (child.nodeType === 3) { if (child.textContent.trim()) return false; }
+      else if (child.nodeType === 1) {
+        children += 1;
+        if (!MEDIA_TAGS.has(child.tagName) && !mediaOnly(child)) return false;
+      }
+    }
+    return children > 0;
+  };
+  for (const node of [...document.querySelectorAll('div, section')]) {
+    if (!node.isConnected || !mediaOnly(node)) continue;
+    if (!node.querySelector('img, picture, figure, video, audio, svg, canvas, iframe, embed, object')) continue;
+    node.replaceWith(...node.childNodes);
+  }
   for (const img of document.querySelectorAll('img')) {
     let src = img.getAttribute('src') || '';
     if (!src || /^data:image\/(?:gif|svg)/i.test(src)) {
@@ -143,6 +166,20 @@ async function settle(win) {
   }
 }
 
+// Chromium reports network failures as bare codes such as
+// "ERR_CONNECTION_CLOSED (-100) loading '…'". The common ones are turned into
+// a plain sentence; anything else is kept verbatim so nothing is hidden. A
+// closed connection almost always comes from the local network or a proxy in
+// front of it, not from the page itself.
+function describeOpenError(message) {
+  const text = String(message || '');
+  if (/ERR_NAME_NOT_RESOLVED/.test(text)) return '域名无法解析，请检查网址或网络连接。';
+  if (/ERR_INTERNET_DISCONNECTED/.test(text)) return '网络未连接。';
+  if (/ERR_ABORTED/.test(text)) return '网页加载被中断，请重试。';
+  if (/ERR_CONNECTION_CLOSED/.test(text)) return '连接被网络或代理中断，请检查网络与代理设置后重试。';
+  return text;
+}
+
 async function openPage(url, { check, onWindow }) {
   const win = new BrowserWindow({
     show: false, width: 1280, height: 900,
@@ -185,11 +222,7 @@ async function openPage(url, { check, onWindow }) {
       : result.error);
     return result;
   } catch (error) {
-    const message = /ERR_NAME_NOT_RESOLVED/.test(error.message) ? '域名无法解析，请检查网址或网络连接。'
-      : /ERR_INTERNET_DISCONNECTED/.test(error.message) ? '网络未连接。'
-        : /ERR_ABORTED/.test(error.message) ? '网页加载被中断，请重试。'
-          : error.message;
-    throw new Error(message);
+    throw new Error(describeOpenError(error.message));
   } finally {
     clearTimeout(timer);
     closeQuietly(win);
@@ -430,4 +463,4 @@ async function convert(input, { folder, signal, check, onProgress, onStage, onWi
   };
 }
 
-module.exports = { convert, normalizeUrl, toMarkdown, countCharacters, localizeImages, LIMITS, IMAGE_EXT };
+module.exports = { convert, normalizeUrl, toMarkdown, countCharacters, localizeImages, describeOpenError, LIMITS, IMAGE_EXT };

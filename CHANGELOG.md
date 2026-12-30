@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5.21 - 2026-12-30
+
+- **网页导入失败时不再只弹英文错误码**：连接被网络或代理中途断开（Chromium 的 `ERR_CONNECTION_CLOSED`）时，原先界面上直接显示 `ERR_CONNECTION_CLOSED (-100) loading 'https://…'`；现在与域名解析失败、网络未连接、加载被中断一样翻成一句中文：“连接被网络或代理中断，请检查网络与代理设置后重试。”，其它未归类的错误仍保留原文，不吞信息。`electron/web-import.cjs` 新增 `describeOpenError()`。
+- 验证：`tests/web-import.test.cjs` 新增 1 项（`ERR_NAME_NOT_RESOLVED` 仍为中文、`ERR_CONNECTION_CLOSED` 给出中文提示、未知错误原样保留），该文件 11 项全过；`npm test` 368 项全过。未改 `backend/*.py`，不需要重打 worker。
+
+- **修复网页导入在部分站点整套图表连同图注丢失**：有些站点把每个 `<figure>` 单独包在一层没有文字的版式 `<div>` 里（类名可能含 `media` 等字样）；内置 Readability 的负向 class 规则会把这类容器整块当作模板杂项删除，里面的图片和图注一起消失，而且因为图片在提取阶段就没了，导入后连“图片未能保存”的警告都不会出现。现在提取前增加一步纯结构拆壳：容器自身无非空文本、子节点全部是媒体元素（`figure/picture/img/video/audio/svg/canvas/iframe/embed/object`）或同样满足条件的嵌套包装时，把子节点提升一层；不匹配站点名、不匹配类名。`electron/web-import.cjs` 的 `liftLazyImages()`。
+- 验证：用改后的实际 `liftLazyImages()` 在真实 Anthropic 报告页（`economic-index-december-2026-report`）上跑 Readability：12 个 `<figure>`、12 个 `<figcaption>`，图注文字完整（修复前为 0）；再用实际的 `localizeImages()` 处理提取结果，12 张图片全部保存、0 失败（12 个有效 PNG）、Markdown 含 12 个图片引用。未改 `backend/*.py`，不需要重打 worker。
+
+- **换上专用应用图标**：新增 `assets/icon.svg` 源图与 `scripts/build-icons.mjs`（由 SVG 生成 512px 的 `assets/icon.png`、多尺寸 `assets/icon.ico` 与 128px 的 `extension/icon.png`）；主窗口在打包版与开发版都使用新图标（开发版取 `assets/icon.ico`，打包版取 `assets/icon.png`），`index.html` 加 favicon，`electron-builder` 的 `win.icon` 指向 `assets/icon.ico`；`scripts/update-shortcuts.ps1` 可把桌面与根目录快捷方式的图标换成 `assets/icon.ico`。涉及 `electron/main.cjs`、`index.html`、`package.json`（新增 `build:icons` 脚本与打包图标字段）、`extension/icon.png`。
+- 验证：`npm run build:icons` 产出 `assets/icon.ico`（98,165 字节）、`assets/icon.png`（146,641 字节）、`extension/icon.png`（15,459 字节）；打包后 `release/v0.5.21/win-unpacked/Local Reader.exe` 的 FileVersion 为 0.5.21，`resources/app.asar` 内 `assets/icon.png`、`assets/icon.ico` 存在，`dist/index.html` 引用新 favicon。
+
+- 发布包：`release/v0.5.21/win-unpacked`（`Local Reader.exe` 223,808,000 字节，`resources/app.asar` 5,251 项）。asar 内已确认：`electron/web-import.cjs` 含 `describeOpenError` 与新中文提示、`electron/main.cjs` 含窗口图标代码、`package.json` 为 0.5.21。打包版实测：本地起一个 TLS 握手被对端直接关闭的服务，走实际 `convert()` 返回“连接被网络或代理中断，请检查网络与代理设置后重试。”；`tests/url-import-e2e.cjs`（`READER_TEST_EXE=release/v0.5.21/win-unpacked/Local Reader.exe`，隔离库）网页导入与勾选翻译两段均 OK（1 张 480×220 图片正常加载、`sourceType=web`、中文译文含数字，渲染层无报错）。未改 `backend/*.py`，worker 沿用现有 `runtime/reader-worker`；打包用本地 `node_modules/electron/dist`（`-c.electronDist`），未重新下载 Electron。
+
 ## 0.5.20 - 2026-12-08
 
 - **新增内置 xAI (Grok) 服务商预设，支持文本与 PDF 原页多模态视觉核对**：设置界面「AI 整理与翻译 → 服务商」新增 **xAI 官方 API · Grok**（默认地址 `https://api.x.ai/v1`，内置 `grok-4.3` 快速多模态与 `grok-4.7` 旗舰多模态选项；支持自定义模型名称与思考强度，留空视觉模型时自动沿用当前 Grok 多模态模型）。主进程 `electron/ai.cjs` 导出 `XAI` 与 `isXai`，`electron/visual.cjs` 自动识别 `api.x.ai` 视觉模型路由。同步新增英文开源主文档 [README.md](README.md)（含系统架构图与能力对照表）及中文完整文档 [README.zh-CN.md](README.zh-CN.md)。

@@ -1,15 +1,17 @@
 # 项目状态
 
-更新日期：2026-12-08（Asia/Shanghai）
+更新日期：2026-12-30（Asia/Shanghai）
 
-## 当前发行：v0.5.20
+## 当前发行：v0.5.21
 
 > 逐项功能改动、实现模块清单与验证细节已统一维护在 [CHANGELOG.md](CHANGELOG.md)。
+
+- **v0.5.21**：网页导入在部分站点整套图表连同图注丢失的修复（提取前拆掉只包媒体的无文字容器）；网页导入连接被中断（`ERR_CONNECTION_CLOSED`）时给出中文提示而不是英文错误码；新增专用应用图标（`assets/icon.svg` 源图，`scripts/build-icons.mjs` 生成 ico/png，exe、窗口、favicon 与扩展统一使用）。
 
 - **流程与导出**：单调递增的多阶段任务进度条（支持不确定态与耗时提示）；新增 Chrome MV3 扩展（`extension/`，阶段 1，通过 `shiyue://` 投递网页）；新增「PDF · 原文 / 译文」A4 导出；支持粘贴网址导入（独立非持久 `web-import` 会话 + Readability 0.6.0 提取 + 图片限额与域名熔断）；顶部「复制」菜单支持 Markdown 与内联图片富文本。
 - **AI 整理与双语交互**：AI 助手支持整篇分段「提出修改」、`mergePrev`/`toList`/`toParagraph`/`setRole`/`split` 等结构动作与双语按 `blockId` 同步，以及默认不勾选的 `rewrite` 文字改写；新增零 token 本地「合并断行」；双栏防闪烁坐标高亮、选中句对侧底纹映射与中英格式同步；Ctrl+滚轮整页等比缩放；可按现状关闭翻译提示条。
 - **解析与核对升级（v0.5.15–v0.5.17）**：表格恢复可编辑单元格网格并强制非空白字符守恒；剔除页边竖排印刷控制条与行吸附边界裁切；右侧「AI 判断」面板支持对被拦截建议进行人工采纳与撤回；翻译全部采纳（单次快照）、4 路并发与独立翻译思考开关；文档库支持文件夹、标签、筛选排序、批量操作、重复检查与统计；Notion 发布支持双语同发与批注转评论。
-- **工程验证**：`npm test` 366 项 Node 回归通过，TypeScript/Vite 构建及打包版核心链路验证记录见 [CHANGELOG.md](CHANGELOG.md)。
+- **工程验证**：`npm test` 368 项 Node 回归通过，TypeScript/Vite 构建及打包版核心链路验证记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## v0.5.14 发布到 Notion
 

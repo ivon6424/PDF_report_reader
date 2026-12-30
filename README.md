@@ -2,7 +2,7 @@
 
 **English | [简体中文](README.zh-CN.md)**
 
-![Version](https://img.shields.io/badge/version-v0.5.20-blue)
+![Version](https://img.shields.io/badge/version-v0.5.21-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-lightgrey)
 ![Stack](https://img.shields.io/badge/stack-Electron%2041%20%7C%20React%2019%20%7C%20Python%203.12-orange)
@@ -96,7 +96,7 @@ flowchart LR
 
 ### Option 1: Portable Windows Release (Recommended for Users)
 
-1. Download **`Local-Reader-v0.5.20-win-x64-portable.zip`** from the [GitHub Releases](https://github.com/ivon6424/PDF_report_reader/releases) page.
+1. Download **`Local-Reader-v0.5.21-win-x64-portable.zip`** from the [GitHub Releases](https://github.com/ivon6424/PDF_report_reader/releases) page.
 2. Extract the archive to a writable user folder (e.g., `Documents\LocalReader`) and run **`Local Reader.exe`**. *(No Node.js or Python installation required; all runtime dependencies, OCR, and offline translation models are bundled.)*
 3. Open **Settings & Backup (设置与备份)**:
    - To use **xAI Grok**: select **xAI 官方 API · Grok**, choose `grok-4.3` or `grok-4.7`, paste your API key from [console.x.ai](https://console.x.ai), and click **Save & Test Connection**.

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Main squircle forest-jade gradient matching 拾页 UI (#315d50) -->
+    <linearGradient id="bgGrad" x1="12%" y1="6%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#3f7463"/>
+      <stop offset="48%" stop-color="#2d594c"/>
+      <stop offset="100%" stop-color="#1b3a31"/>
+    </linearGradient>
+
+    <!-- Subtle warm-jade top radial glow -->
+    <radialGradient id="topGlow" cx="30%" cy="18%" r="66%">
+      <stop offset="0%" stop-color="#74ac98" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#3f7463" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1b3a31" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle inner border gradient -->
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="28%" stop-color="#c9e3d5" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#091814" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <!-- Book cover cradle -->
+    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19352c"/>
+      <stop offset="100%" stop-color="#10241e"/>
+    </linearGradient>
+
+    <!-- Subtle stacked pages gradient -->
+    <linearGradient id="stackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cdd8ce"/>
+      <stop offset="46%" stop-color="#b4c3b6"/>
+      <stop offset="50%" stop-color="#9fb0a3"/>
+      <stop offset="54%" stop-color="#b4c3b6"/>
+      <stop offset="100%" stop-color="#d2dcd3"/>
+    </linearGradient>
+
+    <!-- Left open page gradient (warm archival ivory shading into gutter) -->
+    <linearGradient id="leftPageGrad" x1="0%" y1="10%" x2="100%" y2="35%">
+      <stop offset="0%" stop-color="#fffef9"/>
+      <stop offset="72%" stop-color="#f7f4ea"/>
+      <stop offset="100%" stop-color="#e2ded0"/>
+    </linearGradient>
+
+    <!-- Right base page gradient -->
+    <linearGradient id="rightBaseGrad" x1="0%" y1="20%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#dcd7c7"/>
+      <stop offset="35%" stop-color="#f3efe3"/>
+      <stop offset="100%" stop-color="#fcfaf3"/>
+    </linearGradient>
+
+    <!-- Gently lifted turning page ("拾页") gradient -->
+    <linearGradient id="liftedPageGrad" x1="0%" y1="80%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#e8e4d6"/>
+      <stop offset="26%" stop-color="#faf8f0"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+
+    <!-- Warm amber-gold bookmark ribbon -->
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7d984"/>
+      <stop offset="50%" stop-color="#e2b452"/>
+      <stop offset="100%" stop-color="#be892d"/>
+    </linearGradient>
+
+    <!-- Drop shadow for the outer app tile (clipped-safe inside 1024px) -->
+    <filter id="tileShadow" x="-8%" y="-6%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#0d201a" flood-opacity="0.34"/>
+    </filter>
+
+    <!-- Drop shadow for the open book -->
+    <filter id="bookShadow" x="-14%" y="-12%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#0c1f19" flood-opacity="0.46"/>
+    </filter>
+
+    <!-- Soft shadow cast by the lifted page onto the right page -->
+    <filter id="liftShadow" x="-20%" y="-15%" width="145%" height="145%">
+      <feDropShadow dx="14" dy="18" stdDeviation="15" flood-color="#1b372e" flood-opacity="0.28"/>
+    </filter>
+
+    <!-- Soft shadow for bookmark ribbon -->
+    <filter id="ribbonShadow" x="-30%" y="-15%" width="170%" height="150%">
+      <feDropShadow dx="3" dy="9" stdDeviation="7" flood-color="#173028" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Rounded App Icon Tile -->
+  <g filter="url(#tileShadow)">
+    <rect x="56" y="48" width="912" height="912" rx="208" fill="url(#bgGrad)"/>
+    <rect x="56" y="48" width="912" height="912" rx="208" fill="url(#topGlow)"/>
+    <rect x="61" y="53" width="902" height="902" rx="203" fill="none" stroke="url(#rimGrad)" stroke-width="10"/>
+  </g>
+
+  <!-- Open Book Emblem ("拾页") — optically centered & slightly bolder for small desktop icons -->
+  <g transform="translate(512, 514) scale(1.045) translate(-512, -502)" filter="url(#bookShadow)">
+    <!-- Hardcover folio cradle underneath -->
+    <path d="
+      M 184 352
+      C 184 328, 202 310, 226 310
+      L 456 310
+      C 486 310, 504 324, 512 340
+      C 520 324, 538 310, 568 310
+      L 798 310
+      C 822 310, 840 328, 840 352
+      L 840 714
+      C 840 740, 820 760, 794 760
+      L 560 760
+      C 536 760, 520 770, 512 784
+      C 504 770, 488 760, 464 760
+      L 230 760
+      C 204 760, 184 740, 184 714
+      Z
+    " fill="url(#coverGrad)" opacity="0.62"/>
+
+    <!-- Stacked page thickness with matching rounded bottom corners -->
+    <path d="
+      M 212 652
+      L 212 686
+      C 212 710, 230 726, 254 726
+      L 452 726
+      C 484 726, 502 736, 512 754
+      C 522 736, 540 726, 572 726
+      L 770 726
+      C 794 726, 812 710, 812 686
+      L 812 652
+      Z
+    " fill="url(#stackGrad)" opacity="0.72"/>
+
+    <!-- Left Page -->
+    <path d="
+      M 212 316
+      C 212 294, 230 276, 252 276
+      L 422 276
+      C 470 276, 502 300, 512 336
+      L 512 734
+      C 496 706, 468 694, 424 694
+      L 252 694
+      C 230 694, 212 676, 212 654
+      Z
+    " fill="url(#leftPageGrad)"/>
+
+    <!-- Right Base Page (flat spread underneath the lifted page) -->
+    <path d="
+      M 512 336
+      C 522 300, 554 276, 602 276
+      L 772 276
+      C 794 276, 812 294, 812 316
+      L 812 654
+      C 812 676, 794 694, 772 694
+      L 600 694
+      C 556 694, 528 706, 512 734
+      Z
+    " fill="url(#rightBaseGrad)"/>
+
+    <!-- Minimal editorial lines on left page -->
+    <rect x="266" y="360" width="146" height="22" rx="11" fill="#376758" opacity="0.86"/>
+    <rect x="266" y="420" width="184" height="16" rx="8" fill="#8aa396" opacity="0.54"/>
+    <rect x="266" y="464" width="170" height="16" rx="8" fill="#8aa396" opacity="0.48"/>
+    <!-- Highlighted reading annotation bar on left page -->
+    <rect x="260" y="506" width="170" height="26" rx="8" fill="#f1da88" opacity="0.78"/>
+    <rect x="266" y="511" width="154" height="16" rx="8" fill="#597a6b" opacity="0.54"/>
+    <rect x="266" y="562" width="134" height="16" rx="8" fill="#8aa396" opacity="0.44"/>
+
+    <!-- Gently Lifted / Turning Page ("拾页" signature motif) -->
+    <g filter="url(#liftShadow)">
+      <path d="
+        M 512 336
+        C 526 286, 566 244, 624 228
+        L 732 200
+        C 752 195, 772 209, 772 230
+        L 772 574
+        C 772 595, 756 613, 736 619
+        L 614 654
+        C 562 669, 528 696, 512 734
+        Z
+      " fill="url(#liftedPageGrad)"/>
+
+      <!-- Crisp top edge highlight on the lifted page -->
+      <path d="
+        M 512 336
+        C 526 286, 566 244, 624 228
+        L 732 200
+        C 752 195, 772 209, 772 230
+      " fill="none" stroke="#ffffff" stroke-width="5" opacity="0.92"/>
+
+      <!-- Delicate reading lines positioned cleanly BELOW the bookmark ribbon -->
+      <g transform="translate(558, 412) rotate(-14.8)">
+        <rect x="0" y="0" width="132" height="20" rx="10" fill="#376758" opacity="0.80"/>
+        <rect x="0" y="48" width="154" height="15" rx="7.5" fill="#8aa396" opacity="0.48"/>
+        <rect x="0" y="88" width="132" height="15" rx="7.5" fill="#8aa396" opacity="0.40"/>
+      </g>
+    </g>
+
+    <!-- Center spine crease line -->
+    <path d="M 512 336 L 512 734" stroke="#c3bfb0" stroke-width="4" opacity="0.78"/>
+
+    <!-- Warm Amber-Gold Bookmark Ribbon neatly fitted on top of the lifted page (zero text overlap) -->
+    <g filter="url(#ribbonShadow)">
+      <path d="
+        M 624 228
+        L 690 211
+        L 690 356
+        L 657 328
+        L 624 356
+        Z
+      " fill="url(#ribbonGrad)"/>
+      <!-- Fold highlight along the top lip where ribbon hooks over the lifted page -->
+      <path d="M 624 228 L 690 211 L 690 224 L 624 241 Z" fill="#fff6d6" opacity="0.52"/>
+    </g>
+  </g>
+</svg>

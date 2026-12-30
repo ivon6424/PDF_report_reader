@@ -1358,7 +1358,17 @@ else {
         return net.fetch(pathToFileURL(file).href);
       } catch { return new Response('Not found', { status: 404 }); }
     });
-    window = new BrowserWindow({ width: 1440, height: 960, minWidth: 1000, minHeight: 700, title: '拾页 · 本地阅读器', backgroundColor: '#f8f7f3', autoHideMenuBar: true,
+    const appIcon = (() => {
+      const icoPath = path.join(ROOT, 'assets', 'icon.ico');
+      const pngPath = path.join(ROOT, 'assets', 'icon.png');
+      if (!app.isPackaged && fsSync.existsSync(icoPath)) return icoPath;
+      if (fsSync.existsSync(pngPath)) {
+        const img = nativeImage.createFromPath(pngPath);
+        if (!img.isEmpty()) return img;
+      }
+      return undefined;
+    })();
+    window = new BrowserWindow({ width: 1440, height: 960, minWidth: 1000, minHeight: 700, title: '拾页 · 本地阅读器', icon: appIcon, backgroundColor: '#f8f7f3', autoHideMenuBar: true,
       webPreferences: { preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true, spellcheck: false } });
     window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
     window.webContents.on('will-navigate', event => event.preventDefault());

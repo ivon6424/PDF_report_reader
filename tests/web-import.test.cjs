@@ -6,7 +6,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const { convert, normalizeUrl, toMarkdown, countCharacters, localizeImages, LIMITS } = require('../electron/web-import.cjs');
+const { convert, normalizeUrl, toMarkdown, countCharacters, localizeImages, describeOpenError, LIMITS } = require('../electron/web-import.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const read = rel => fs.readFileSync(path.join(ROOT, rel), 'utf8');
@@ -111,4 +111,13 @@ test('抓取失败不会留下半成品：convert 在返回前不写文档以外
   const folder = scratch();
   await assert.rejects(convert('not a url', { folder }));
   assert.deepEqual(fs.readdirSync(folder), [], 'a rejected URL must not create anything');
+});
+
+test('连接被中途断开时给出中文提示，未识别的错误原样保留', () => {
+  assert.match(
+    describeOpenError("ERR_CONNECTION_CLOSED (-100) loading 'https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/'"),
+    /连接被网络或代理中断/,
+  );
+  assert.match(describeOpenError('ERR_NAME_NOT_RESOLVED (-105) loading'), /域名无法解析/);
+  assert.equal(describeOpenError('ERR_SOMETHING_ELSE (-2) loading'), 'ERR_SOMETHING_ELSE (-2) loading');
 });

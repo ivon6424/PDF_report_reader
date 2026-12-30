@@ -1,7 +1,7 @@
 {
   "name": "local-reader",
   "productName": "Local Reader",
-  "version": "0.5.20",
+  "version": "0.5.21",
   "description": "PDF 正文净化、文档 AI 对话、可预览修改与本地阅读标注",
   "author": "Local Reader",
   "private": true,
@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
+    "build:icons": "node scripts/build-icons.mjs",
     "start": "electron .",
     "package": "npm run build && electron-builder --win dir",
     "test": "node --test tests/*.test.cjs",
@@ -48,12 +49,14 @@
   },
   "build": {
     "directories": {
-      "output": "release/v0.5.20"
+      "output": "release/v0.5.21"
     },
     "files": [
       "dist/**/*",
       "electron/**/*",
       "!electron/**/*.bak-*",
+      "assets/icon.ico",
+      "assets/icon.png",
       "package.json",
       "THIRD_PARTY_NOTICES.md"
     ],
@@ -68,7 +71,8 @@
       }
     ],
     "win": {
-      "target": "dir"
+      "target": "dir",
+      "icon": "assets/icon.ico"
     }
   }
 }
